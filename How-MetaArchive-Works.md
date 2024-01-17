@@ -1,16 +1,16 @@
-# MetaArchive In a Nut Shell
+# MetaArchive In a Nutshell
 
-MetaArchive uses the free open source  [LOCKSS](/public-documentation/MetaArchive Cooperative/Knowledge Base/LOCKSS) archiving software to operate a network of preservation servers. Due to the low cost participation it is affordable for libraries of all sizes. LOCKSS is an ACM award winning digital preservation technology which preserves all formats and genres of web-published content from full fledged web sites to simple web hosted directories.
+MetaArchive uses the free open source [LOCKSS](https://github.com/MetaArchive/public-documentation/wiki/LOCKSS) archiving software to operate a network of preservation servers. Due to the low-cost participation, it is affordable for libraries of all sizes. LOCKSS is an ACM award-winning digital preservation technology which preserves all formats and genres of web-published content, from full-fledged websites to simple web hosted directories.
 
 Content is stored in and restored to its original format. Participating institutions identify valuable digital assets that they wish to preserve safely. They make the corresponding digital content accessible to MetaArchive network servers, so-called LOCKSS caches, which are configured to copy content, update it to its latest versions on a regular basis, and ensure its integrity over time.
 
-All content is stored in multiple copies on multiple caches at geographically dispersed locations. The MetaArchive network manages the number of replication so that a loss of all copies becomes extremely unlikely. If an institution loses preserved content for whatever reason its content is restored in its original form.
+All content is stored in multiple copies on multiple caches at geographically dispersed locations. The MetaArchive network manages the number of replication so that a loss of all copies becomes extremely unlikely. If an institution loses preserved content for whatever reason, its content is restored in its original form.
 
 ## The Steps of Preservation with MetaArchive
 
 ### Phase 1: Preparing Content
 
-For some collections Content Preparation is very easy. In other cases some more effort may be necessary. For the more technically interested, [Content Preparation](https://wiki.metaarchive.org/metawiki/index.php/DDPContentPreparation "DDPContentPreparation") covers content issues related to specific web server configurations and hosting scenarios. [Ingest Procedures Overview](https://wiki.metaarchive.org/metawiki/index.php/MetaArchive_Ingest_Procedures_Overview "MetaArchive Ingest Procedures Overview") provides an even more practical set-by-step walkthrough of the final stages of content preparation (plugin development, manifest pages, Conspectus entries, etc.). A general outline follows for the average reader.
+For some collections, Content Preparation is very easy. In other cases, some more effort may be necessary. For the more technically interested, [Content Preparation](https://wiki.metaarchive.org/metawiki/index.php/DDPContentPreparation "DDPContentPreparation") covers content issues related to specific web server configurations and hosting scenarios. [Ingest Procedures Overview](https://wiki.metaarchive.org/metawiki/index.php/MetaArchive_Ingest_Procedures_Overview "MetaArchive Ingest Procedures Overview") provides an even more practical set-by-step walkthrough of the final stages of content preparation (plugin development, manifest pages, Conspectus entries, etc.). A general outline follows for the average reader.
 
 1. A **Content Owner** identifies valuable digital content that needs to be safely preserved, for example:
 	* electronic theses and dissertations
@@ -28,8 +28,8 @@ For some collections Content Preparation is very easy. In other cases some more 
 	* provides some descriptive metadata for the collection
 4. A **Technical Person** reviews the prepared (or staged) content, by:
 	* planning the crawl procedure used by LOCKSS caches when ingesting/updating content;
-	* tailors this procedure to the web site being crawled (i.e., defines Plugin crawl rules), for example:
-		+ defines rules to ignore links to ephemeral information such as 'Recent Announcements', 'Lastest News', etc.; and
+	* tailors this procedure to the website being crawled (i.e., defines Plugin crawl rules), for example:
+		+ defines rules to ignore links to ephemeral information such as 'Recent Announcements', 'Latest News', etc.; and
 		+ defines rules to include all intended files (e.g., tiffs) but exclude all unintended files (e.g., low res jpgs)
 	* planning how to organize contents so that LOCKSS caches archive big collections in manageable archival units (generally between 1GB-30GB)
 	* making sure that the harvesting procedure will guide LOCKSS caches to copy all content needed to restore the collection in the event of total loss of the originals
@@ -57,7 +57,7 @@ Ingest of the new content becomes possible once MetaArchive servers have noticed
 2. A **Tech Person** at each assigned location adds the identified content to his/her caches configuration; and
 3. The **LOCKSS software** starts to take care of the new content along with other preserved content.
 
-Member creates entry in the MetaArchive [Conspectus](/public-documentation/MetaArchive Cooperative/Knowledge Base/Conspectus), describing the collection(s) it is submitting for ingest.
+Member creates entry in the MetaArchive [Conspectus](https://github.com/MetaArchive/public-documentation/wiki/Conspectus), describing the collection(s) it is submitting for ingest.
 
 ![Ingest.png](attachments/Ingest.png)
 

@@ -6,14 +6,11 @@ This document provides an overview of the current recommendations and requiremen
 
 ## Skills Recommendations
 
-
 Our Member institutions have identified three key roles that they assign to their local staff members in order to effectively [run their caches](https://confluence.educopia.org/display/MET/LOCKSS+Cache) and prepare their content for ingest into the MetaArchive Preservation Network: cache administration, plugin development, and data wrangling. It is possible that a single technical staff member may be responsible for one or more of these roles. For example, the staff member assigned to plugin development and data wrangling may be the same person (if not they should, if possible, work closely together). The MetaArchive Central staff provides training for these roles as requested. The anticipated time commitments, skill-sets, and common tasks, as based on current Member experiences, are documented below.
 
 ### 1.1 Cache Administration
 
 MetaArchive recommends that *at least two people* from each member organization have SSH access to their LOCKSS cache.
-
-
 
 <table class="wrapped confluenceTable">
  <colgroup>

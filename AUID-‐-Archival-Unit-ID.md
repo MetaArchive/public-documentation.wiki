@@ -1,3 +1,3 @@
-Each [Archival Unit](/public-documentation/MetaArchive Cooperative/Knowledge Base/Archival Units (AUs)) has a specific identifier, known as an **AUID**.  
+Each [Archival Unit](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) has a specific identifier, known as an **AUID**.  
 
 

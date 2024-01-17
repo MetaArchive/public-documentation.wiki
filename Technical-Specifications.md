@@ -1,12 +1,11 @@
 Technical Specifications for MetaArchive are updated annually.  They are published on the MetaArchive website, linked from [the Documentation-Resources page](https://metaarchive.org/documentation-resources/).
 
-Introduction
-------------
+## Introduction
 
 This document provides an overview of the current recommendations and requirements for administering a preservation cache for the MetaArchive Cooperative, including staffing and hardware. This document was last revised by the Technical Committee in June 2021, with minor updates in March 2022.
 
-1. Skills Recommendations
--------------------------
+## Skills Recommendations
+
 
 Our Member institutions have identified three key roles that they assign to their local staff members in order to effectively [run their caches](https://confluence.educopia.org/display/MET/LOCKSS+Cache) and prepare their content for ingest into the MetaArchive Preservation Network: cache administration, plugin development, and data wrangling. It is possible that a single technical staff member may be responsible for one or more of these roles. For example, the staff member assigned to plugin development and data wrangling may be the same person (if not they should, if possible, work closely together). The MetaArchive Central staff provides training for these roles as requested. The anticipated time commitments, skill-sets, and common tasks, as based on current Member experiences, are documented below.
 

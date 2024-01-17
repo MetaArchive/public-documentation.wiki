@@ -1,6 +1,6 @@
 ## Manifest Page
 
-A [Manifest Page](/public-documentation/MetaArchive Cooperative/Knowledge Base/HTML Manifest Page) is an HTML page that lists enough top-level web addresses for the LOCKSS harvesters to discover the entirety of content to be preserved for a given AU.  They are **required** when creating [AUs](/public-documentation/MetaArchive Cooperative/Knowledge Base/Archival Units (AUs)).
+An [HTML Manifest Page](https://github.com/MetaArchive/public-documentation/wiki/HTML-Manifest-Page) is an HTML page that lists enough top-level web addresses for the LOCKSS harvesters to discover the entirety of content to be preserved for a given AU.  They are **required** when creating [AUs](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)).
 
 ## Manifest File
 

@@ -1,0 +1,1 @@
+**Proxy Crawling** is a method of copying AUs across the network when the content is no longer available on its staging server.

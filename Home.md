@@ -1,11 +1,27 @@
 Welcome to the public-documentation wiki!
 
+[About MetaArchive Documentation](https://github.com/MetaArchive/public-documentation/wiki/About-MetaArchive-Documentation)
+
+<table border="0">
+ <tr>
+    <td><b style="font-size:30px">[How MetaArchive Works](https://github.com/MetaArchive/public-documentation/wiki/How-MetaArchive-Works)</b></td>
+    <td><b style="font-size:30px">Title 2</b></td>
+    <td><b style="font-size:30px">Title 2</b></td>
+ </tr>
+ <tr>
+    <td>[MetaArchive Tools](https://github.com/MetaArchive/public-documentation/wiki/MetaArchive-Tools)<br \>
+        [Technical Specifications](https://github.com/MetaArchive/public-documentation/wiki/Technical-Specifications)<br \>
+        [Who Uses What](https://github.com/MetaArchive/public-documentation/wiki/Who-Uses-What)</td>
+    <td>Lorem ipsum ...</td>
+    <td>Lorem ipsum ...</td>
+ </tr>
+</table>
+
+
 * Home
-    * [About MetaArchive Documentation](https://github.com/MetaArchive/public-documentation/wiki/About-MetaArchive-Documentation)
-    * [How MetaArchive Works](https://github.com/MetaArchive/public-documentation/wiki/How-MetaArchive-Works)
-        * [MetaArchive Tools](https://github.com/MetaArchive/public-documentation/wiki/MetaArchive-Tools)
-        * [Technical Specifications](https://github.com/MetaArchive/public-documentation/wiki/Technical-Specifications)
-        * [Who Uses What](https://github.com/MetaArchive/public-documentation/wiki/Who-Uses-What)
+    * 
+    * 
+
     * [Technical Workflows]()
         * [Prepare Content for Ingest]()
         * [Ingest Content]()

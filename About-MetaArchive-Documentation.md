@@ -5,7 +5,7 @@
 * Working documentation related to the everyday business of MetaArchive can be found in Google Docs.
 * Technical documentation and workflows covering how to do digital preservation is here in GitHub.
 * As a principle, we try to make as much of our documentation safely available as we can, so that the larger digital preservation community can benefit.
-* By joining MetaArchive, you can contribute to our documentation by signing up with the [Community Facilitator](/public-documentation/MetaArchive Cooperative/Knowledge Base/Community Facilitator).
+* By joining MetaArchive, you can contribute to our documentation by signing up with the [Community Facilitator](https://github.com/MetaArchive/public-documentation/wiki/Community-Facilitator).
 
 ## Where to find the documentation you need:
 
@@ -29,16 +29,16 @@
 	+ Outreach and Advocacy
 	+ Research
 * **Technical information** (ingest process, setting up and maintaining servers, etc.) **is here in GitHub**
-* + [How MetaArchive Works](/public-documentation/MetaArchive Cooperative/How MetaArchive Works) includes "big picture" guides on how MetaArchive members preserve digital content, including overviews, technical specifications, and which member institutions use which tools in their workflows.
-	+ [Technical Workflows](/public-documentation/MetaArchive Cooperative/Technical Workflows) are step-by-step guides on how to complete certain tasks, including preparing content for ingest, ingesting and monitoring content, and resolving problems.
-	+ [Knowledge Base](/public-documentation/MetaArchive Cooperative/Knowledge Base) pages serve as a glossary and include information about individual terms and tools, as well as best practices and additional contextual information that is helpful.
-	+ Network Administration (restricted) pages include technical workflows for network administrators.  If you need access to these pages, please contact the [Community Facilitator](/public-documentation/MetaArchive Cooperative/Knowledge Base/Community Facilitator).
-	+ Technical Team (restricted) pages include technical documentation for MetaArchive central staff developers. If you need access to these pages, please contact the [Community Facilitator](/public-documentation/MetaArchive Cooperative/Knowledge Base/Community Facilitator).
+* + [How MetaArchive Works](https://github.com/MetaArchive/public-documentation/wiki/How-MetaArchive-Works) includes "big picture" guides on how MetaArchive members preserve digital content, including overviews, technical specifications, and which member institutions use which tools in their workflows.
+	+ [Technical Workflows](https://github.com/MetaArchive/public-documentation/wiki/Technical-Workflows) are step-by-step guides on how to complete certain tasks, including preparing content for ingest, ingesting and monitoring content, and resolving problems.
+	+ [Knowledge Base](https://github.com/MetaArchive/public-documentation/wiki/Knowledge-Base) pages serve as a glossary and include information about individual terms and tools, as well as best practices and additional contextual information that is helpful.
+	+ Network Administration (restricted) pages include technical workflows for network administrators.  If you need access to these pages, please contact the [Community Facilitator](https://github.com/MetaArchive/public-documentation/wiki/Community-Facilitator).
+	+ Technical Team (restricted) pages include technical documentation for MetaArchive central staff developers. If you need access to these pages, please contact the [Community Facilitator](https://github.com/MetaArchive/public-documentation/wiki/Community-Facilitator).
 
 ## Using and editing this wiki:
 
-* Anyone can read through the public pages of this GitHub site, and suggest changes by contacting the [Community Facilitator](/public-documentation/MetaArchive Cooperative/Knowledge Base/Community Facilitator).
-* Members of MetaArchive can contact the [Community Facilitator](/public-documentation/MetaArchive Cooperative/Knowledge Base/Community Facilitator) request access to:
+* Anyone can read through the public pages of this GitHub site, and suggest changes by contacting the [Community Facilitator](https://github.com/MetaArchive/public-documentation/wiki/Community-Facilitator).
+* Members of MetaArchive can contact the [Community Facilitator](https://github.com/MetaArchive/public-documentation/wiki/Community-Facilitator) to request access to:
 	+ edit this GitHub site
 	+ see and edit documents in Google Docs
 * Members interested in improving documentation are invited to join the Documentation Committee!

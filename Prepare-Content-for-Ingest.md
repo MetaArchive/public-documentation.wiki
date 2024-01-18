@@ -12,14 +12,13 @@ It would be ideal to work on creating an effective and accurate inventory of all
 
 *Basic Example of an Excel Digital Collection Inventory*
 
-![image2022-9-23_14-8-53.png](attachments/image2022-9-23_14-8-53.png)  
+![Spreadsheet view of a Basic Example of an Excel Digital Collection Inventory](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/image2022-9-23_14-8-53.png)  
 
 #### Categories of Content
 
 An effective strategy to organize content is to differentiate collections according to relevant categories. There are many different possible categories, and each MetaArchive institution is best situated to know these options for their own collections. One example of a category would be to assign each digital collection a type category based on the nature of the collection content. Examples of these content categories such as “Photographs,” “Documents,” “Public Records,” “Oral Histories,” and “Audio” or “Video” are appropriate designations. 
 
 MetaArchive members may also find it useful to note the origin of the digital collections and whether the content has an “analog” counterpart or if it is “born digital.” Analog to digital content means that a given collection is a digital facsimile of a real physical set of materials. “Born Digital,” on the other hand, indicates that a collection was generated from its inception as digital data and does not have a corresponding physical version.  
-
 
 #### **Date of Creation and Extent**
 
@@ -62,7 +61,7 @@ In addition to creating an inventory, it is important to develop selection crite
 * **Significance**: How important might a given digital collection be to future users of the content? How does it relate to persons, events, or other features of importance either for the local region, institutional audience, country of origin, or for the world as a whole?
 * **Frequency of Use**: How much is the collection used by scholars, students, or members of the local community? Digital collections that are in higher demand and significance to the institution's patrons should be given higher preservation priority.
 * **Age of Content:** The more time that has passed since the original digitization the more at risk the collection data can be for degradation. Depending on formatting and other circumstances this degradation can occur within 5 years. Additionally if the physical collection the digital scans were made from is very old, fragile, or at risk for damage this also should give the preservation of digital copies of this material priority for ingest into MetaArchive.
-* **Extent of Content Data**: How many gigabytes of digital content is present in each collection under consideration for preservation? Ingest batches preserved through MetaArchive work best when in the area of 30-100 gigabytes. Larger collections can be accommodated by MetaArchive, but these require the data to be divided into ingest units of the suggested size. **<!-- CL: will they still be divided into ingest units of the suggested size? RH: Note that this size range differs from AU recommended sizes listed elsewhere in this document! -->**
+* **Extent of Content Data**: How many gigabytes of digital content is present in each collection under consideration for preservation? Ingest batches preserved through MetaArchive work best when in the area of 30-100 gigabytes. Larger collections can be accommodated by MetaArchive, but these require the data to be divided into ingest units of the suggested size.
 * **Value of Resource**: It is useful to consider the monetary value of digital collections and their physical parent collection. Consider also the investment in institutional time and resources in digitizing this content when making preservation priorities.
 * **Who Owns Rights:** This is frequently a topic of concern with digital preservation and digitization. It is suggested that collections to which an institution indisputably holds the copyright be given priority for preservation both for intellectual property reasons and because it may represent a truly unique and valuable cultural heritage resource. The MetaArchive is a dark archive with zero content access outside of the content owner and the MetaArchive staff.
 * **Digital Quality:** Consider the quality of the original digitization that created the collections in question. Is it high quality or low quality? Does it accurately capture the original material and is it a useful substitute for viewing the physical items? If digitization was done poorly and resulted in blurry, inaccurate, or low resolution digital copies, the poor quality should weigh against this material being digitally preserved.
@@ -134,7 +133,7 @@ Situations when file names need revision:
 * File naming structure is unclear and not useful in identifying collection content.
 * File names are highly inconsistent or inaccurate.
 
-![image2022-9-23_14-10-1.png](attachments/image2022-9-23_14-10-1.png)
+![Spreadsheet showing records of file name changes](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/image2022-9-23_14-10-1.png)
 
 *Example Spreadsheet recording file name changes*
 
@@ -208,11 +207,9 @@ vchs-dc2005-001-0008.jpg, 2005.001.0008       8/30/2005 1/11/2008 <http://vision
 
 ##### Example of Item Level Metadata exported from InDiPres member collection metadata in CONTENTdm
 
-![image2022-9-23_14-10-41.png](attachments/image2022-9-23_14-10-41.png)
+![Spreadsheet view of item-level metadata](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/image2022-9-23_14-10-41.png)
 
 *InDiPres member CONTENTdm metadata formatted in an Excel Spreadsheet*
-
-See the MetaArchive Content Policy **<CL: is this still a thing?>** for guidelines and recommendations on selecting or prioritizing collections for preservation.
 
 ### Personally Identifiable Information (PII)
 

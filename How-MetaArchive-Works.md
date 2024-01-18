@@ -10,7 +10,7 @@ All content is stored in multiple copies on multiple caches at geographically di
 
 ### Phase 1: Preparing Content
 
-For some collections, Content Preparation is very easy. In other cases, some more effort may be necessary. For the more technically interested, [Content Preparation](https://wiki.metaarchive.org/metawiki/index.php/DDPContentPreparation "DDPContentPreparation") covers content issues related to specific web server configurations and hosting scenarios. [Ingest Procedures Overview](https://wiki.metaarchive.org/metawiki/index.php/MetaArchive_Ingest_Procedures_Overview "MetaArchive Ingest Procedures Overview") provides an even more practical set-by-step walkthrough of the final stages of content preparation (plugin development, manifest pages, Conspectus entries, etc.). A general outline follows for the average reader.
+For some collections, [Content Preparation](https://github.com/MetaArchive/public-documentation/wiki/Prepare-Content-for-Ingest) is very easy. In other cases, some more effort may be necessary. [Ingest Content workflow](https://github.com/MetaArchive/public-documentation/wiki/Ingest-Content) provides an even more practical set-by-step walkthrough of the final stages of content preparation (plugin development, manifest pages, Conspectus entries, etc.). A general outline follows for the average reader.
 
 1. A **Content Owner** identifies valuable digital content that needs to be safely preserved, for example:
 	* electronic theses and dissertations
@@ -36,7 +36,7 @@ For some collections, Content Preparation is very easy. In other cases, some mor
 
 Member institutions prepare content for preservation, producing packages of content according to their local needs and workflows.
 
-![Prepare.png](attachments/Prepare.png)
+![Preparing different digital contents and adding them to an Archival Unit (AU)](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/Prepare.png)
 
 ### Phase 2: Configuring the MetaArchive Network to Ingest Content
 
@@ -54,47 +54,47 @@ Ingest of the new content becomes possible once MetaArchive servers have noticed
 	1. Decisions are guided by the goal to replicate all content 7 times, thus seven caches are identified;
 	2. Chosen caches need to have sufficient disc space to store content; and
 	3. Caches chosen are geographically dispersed
-2. A **Tech Person** at each assigned location adds the identified content to his/her caches configuration; and
+2. A **Tech Person** at each assigned location adds the identified content to his/her cache's configuration; and
 3. The **LOCKSS software** starts to take care of the new content along with other preserved content.
 
-Member creates entry in the MetaArchive [Conspectus](https://github.com/MetaArchive/public-documentation/wiki/Conspectus), describing the collection(s) it is submitting for ingest.
+The member creates an entry in the MetaArchive [Conspectus](https://github.com/MetaArchive/public-documentation/wiki/Conspectus), describing the collection(s) it is submitting for ingest.
 
-![Ingest.png](attachments/Ingest.png)
+![View of the Conspectus ingest page](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/Ingest.png)
 
-Member makes content available to network via web “staging” server.
+Member makes content available to the network via a web “staging” server.
 
-![Ingest_02.png](attachments/Ingest_02.png)
+![Diagram of the AU on the Staging Server, and the plugin being used to send the AU to the member storage node](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/Ingest_02.png)
 
 Five member storage nodes are assigned to ingest the new content.
 
-![Five_Replications.png](attachments/Five_Replications.png)
+![Diagram of the Staging Server sending the AU to five other LOCKSS box servers in the MetaArchive network](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/Five_Replications.png)
 
 ### Phase 4: Preserving Content
 
 1. The **LOCKSS software** running on each cache executes its processes on a routine schedule by:
-	* harvesting content through the Internet from the url locations given in its configuration;
+	* harvesting content through the Internet from the URL locations given in its configuration;
 	* including all content that pass through the crawl rules defined for the collections;
-	* initiating polls about the make up of preserved content with other LOCKSS caches in the network;
+	* initiating polls about the makeup of preserved content with other LOCKSS caches in the network;
 	* voting in polls initiated by peers; and
 	* repairing content if a poll result shows convincingly that contents stored locally is inconsistent with the copies held by the majority of caches (memory failure can lead to such a situation)
-	1. helping other caches to repair content;
-2. The **MetaArchive Central Staff** uses the Cache Manager and Conspectus tools to monitor the network status to insure that:
+	1. Helping other caches to repair content;
+2. The **MetaArchive Central Staff** uses the Cache Manager and Conspectus tools to monitor the network status to ensure that:
 	* content is replicated sufficiently; and
 	* the network operates correctly
 3. The **Content Owner** revisits Phase 1 decisions and solutions whenever content structure changes; and
-4. The **Content Owner** and **Tech Person** regularly audit content as it is preserved on caches to insure that the harvesting procedures put in place guide the LOCKSS caches correctly when ingesting and updating content (If not please go back to Phase 1, Step 4)
+4. The **Content Owner** and **Tech Person** regularly audit content as it is preserved on caches to ensure that the harvesting procedures put in place guide the LOCKSS caches correctly when ingesting and updating content (If not, please go back to Phase 1, Step 4)
 
-Members can monitor progress and completion of ingest process via the Conspectus.
+Members can monitor progress and completion of the ingest process via the Conspectus.
 
-![How_MetaArchive_Works_05.png](attachments/How_MetaArchive_Works_05.png)
+![Screenshot of a successful ingest page in Conspectus](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/How_MetaArchive_Works_05.png)
 
 After ingest, storage nodes regularly and iteratively check in with each other (called "polling and voting") to make sure that all five copies of the content remain identical over time.
 
-![2022-10-10 12_55_09-How_MetaArchive_Works_07.png](attachments/2022-10-10 12_55_09-How_MetaArchive_Works_07.png)
+![Diagram of the polling and voting mechanism between five servers](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/2022-10-10%2012_55_09-How_MetaArchive_Works_07.png)
 
 If a mismatch is detected between two nodes, the servers determine regarding which copies are correct and which do not match, and then the network repairs the corrupted files and records that action.
 
-![How_MetaArchive_Works_08.png](attachments/How_MetaArchive_Works_08.png)
+![Diagram of a corrupted file being identified and replaced with a healthy copy](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/How_MetaArchive_Works_08.png)
 
 ### Phase 5: Restoration of Content
 
@@ -103,10 +103,8 @@ If the original data is lost:
 1. The **MetaArchive Central Staff** helps the institution to identify caches where their content is replicated; and
 2. The **Tech Staff** use the proxy feature of one of these caches to restore preserved content
 
-Member alerts the network administrator via email and requests a preserved copy.
+The member alerts the network administrator via email and requests a preserved copy.
 
-Network administrator retrieves a copy from the network and makes it available via download to member institution.
+The network administrator retrieves a copy from the network and makes it available via download to the member institution.
 
 In case of a local disaster or hardware failure, members can contact the network administrator to set up a replacement server and recover the content from the MetaArchive.
-
-<a class="top-link hide" href="#top">↑</a>

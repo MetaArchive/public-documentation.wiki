@@ -29,5 +29,5 @@ Turning on “Server access logging” is recommended to be able to monitor and 
 On the Permissions tab under “Public Access” select “Everyone” and check “List objects”. There will be a warning that, “This bucket will have public access.” Notify the system admin because Amazon will email a warning that the bucket is public. 
 
 + Bucket Policy
-
+<!-- REVIST 2024-01-19 KH -- We'll need to update these links once we get the new properties repo in play (waiting on Clay Miller)  -->
 The current [Bucket Policy is on GitHub](https://github.com/hannahlwang/metaarchive-s3-bucket-policy). Replace your-bucket-name, and cidr-for-local-testing, and replace IPs with the [MetaArchive Allow List](http://admin.metaarchive.org/protected/network/ips/metaarchive.ips) (credentials are listed on this [wiki page](https://wiki.metaarchive.org/metawiki/index.php/Credentials)).

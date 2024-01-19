@@ -14,11 +14,11 @@ This documentation describes the process for setting up an Amazon S3 bucket as a
 
 #### Properties
 
-##### * Static website hosting
+* Static website hosting
 
 Create the S3 bucket. On the Properties tab for the bucket choose “Static website hosting” and click “Use this bucket to host a website”. For Index document put “index.html”. Note the value of the Endpoint which will be something like <http://your-bucket-name.s3-website-your-region.amazonaws.com> (i.e. <http://your-bucket-name.s3-website-us-west.amazonaws.com>). 
 
-##### * Server access logging
+* Server access logging
 
 Turning on “Server access logging” is recommended to be able to monitor and troubleshoot any issues. To do this select “Enable logging” under “Server access logging” and choose a previously created S3 bucket to store your logs.
 

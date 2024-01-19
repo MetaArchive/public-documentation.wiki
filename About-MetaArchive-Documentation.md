@@ -1,7 +1,7 @@
 
 ## Summary
 
-* Official documentation related to the MetaArchive Cooperative as an organization is on the [MetaArchive website] (https://metaarchive.org/).
+* Official documentation related to the MetaArchive Cooperative as an organization is on the [MetaArchive website](https://metaarchive.org/).
 * Working documentation related to the everyday business of MetaArchive can be found in Google Docs.
 * Technical documentation and workflows covering how to do digital preservation is here in GitHub.
 * As a principle, we try to make as much of our documentation safely available as we can, so that the larger digital preservation community can benefit.

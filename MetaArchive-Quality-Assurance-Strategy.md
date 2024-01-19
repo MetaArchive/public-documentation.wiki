@@ -1,6 +1,6 @@
 ## Introduction
 
-Quality assurance is the combination of control measures and quality control checks to ensure quality and consistency in a process. MetaArchive’s LOCKSS network has a variety of roles and responsibilities to ingest and preserve digital objects. The quality assurance program described below outlines how MetaArchive and its members work together to ensure that the desired content is receiving ongoing preservation. This document is organized into sections based on workflow stages described in [How MetaArchive Works](https://confluence.educopia.org/display/MET/How+MetaArchive+Works) and user roles described in [About MetaArchive Documentation](https://confluence.educopia.org/display/MET/About+MetaArchive+Documentation).
+Quality assurance is the combination of control measures and quality control checks to ensure quality and consistency in a process. MetaArchive’s LOCKSS network has a variety of roles and responsibilities to ingest and preserve digital objects. The quality assurance program described below outlines how MetaArchive and its members work together to ensure that the desired content is receiving ongoing preservation. This document is organized into sections based on workflow stages described in [How MetaArchive Works](https://github.com/MetaArchive/public-documentation/wiki/How-MetaArchive-Works) and user roles described in [About MetaArchive Documentation](https://github.com/MetaArchive/public-documentation/wiki/About-MetaArchive-Documentation).
 
 It may be desirable to manage some or all of these activities through a project management tool like Airtable that allows automated messages and reminders to be scheduled, in addition to being transparent to members. The activities in this document have been mapped to a [RACI matrix to clarify roles and responsibilities](https://docs.google.com/spreadsheets/d/1i1DbAZMypBd5usb1BniEABDok2ENHn0-pgEBJhiVe4Y/edit?usp=sharing) (displayed below).
 
@@ -842,16 +842,16 @@ It may be desirable to manage some or all of these activities through a project 
 
 ## Prepare
 
-The [preparation of content for ingestion](https://confluence.educopia.org/display/MET/Prepare+Content+for+Ingest) into MetaArchive involves many steps and decisions as directories and files are arranged into archival units and packaged. The following recommendations and quality control checks for data wranglers helps members assure that the content they think they are sending is indeed the content that is sent.
+The [preparation of content for ingestion](https://github.com/MetaArchive/public-documentation/wiki/Prepare-Content-for-Ingest) into MetaArchive involves many steps and decisions as directories and files are arranged into archival units and packaged. The following recommendations and quality control checks for data wranglers helps members assure that the content they think they are sending is indeed the content that is sent.
 
 Primary Role(s): data wrangler
 
 * When asserting intellectual control over a collection and its objects, don’t rush. Take the time to gather and collect the necessary information.
 * While reviewing selected collections and objects, sample some objects to be sure they meet your selection criteria.
-* Once your files are organized, data wranglers should run the [find-bad-files python script](https://github.com/MetaArchive/metaarchive-qa-tools) to identify any invalid file names. Rename any files identified and re-run the script.
+* Once your files are organized, data wranglers should run the [find-bad-files python script](https://github.com/MetaArchive/public-documentation/wiki/Using-the-BagIt-find%E2%80%90bad%E2%80%90files.py-Script) to identify any invalid file names. Rename any files identified and re-run the script.
 * If it hasn’t already occurred as part of processing, run tools to check for personally identifiable information, such as [bulk extractor](https://forensics.wiki/bulk_extractor/). Sensitive data is not permitted in the MetaArchive network.
 * When arranging collection objects into Archival Units (AUs), use naming conventions that indicate their relationship. Be sure that no individual AU exceeds the maximum size limit of 300 GB.
-* If you are packaging AUs into BagIt bags, sample some of the bags to verify they contain the expected content. Also check for required metadata in [bag-info.txt](https://confluence.educopia.org/display/MET/Bags+and+Bagging).
+* If you are packaging AUs into BagIt bags, sample some of the bags to verify they contain the expected content. Also check for required metadata in [bag-info.txt](https://github.com/MetaArchive/public-documentation/wiki/Bags-and-Bagging).
 * For serialized AUs (converted to uncompressed ZIP or TAR files), unpack a sample and verify that content matches what is expected.
 
 ## Ingestion
@@ -887,7 +887,7 @@ Primary Role(s): content manager, network administrator
 - AU File table
 * The AU Status page includes a table of all the URLs for each file in the AU. If you click on a URL, you will see a split page, the top half will include LOCKSS metadata on the file and the bottom half will attempt to render the content.
 
-+ Conspectus contains a [feature to validate BagIt bag manifests for AUs stored in LOCKSS](/public-documentation/MetaArchive Cooperative/Technical Workflows/Content Management/Monitoring). This requires you to retain a copy of the bag manifest to upload and compare.
++ Conspectus contains a [feature to validate BagIt bag manifests for AUs stored in LOCKSS](https://github.com/MetaArchive/public-documentation/wiki/Content-Management-and-Monitoring). This requires you to retain a copy of the bag manifest to upload and compare.
 
 ## Monitor and Repair
 
@@ -915,8 +915,8 @@ Primary Role(s): network administrator, content manager, server administrator
 - For each AU, the following data should be gathered
 * AU Name
 * Plugin
-* [AU Status](https://confluence.educopia.org/display/MET/Conspectus#Conspectus-ArchivalUnitStatus)
-* [Site Availability](https://confluence.educopia.org/display/MET/Conspectus#Conspectus-SiteUp/SiteDown)
+* [AU Status](https://github.com/MetaArchive/public-documentation/wiki/Conspectus#archival-unit-status)
+* [Site Availability](https://github.com/MetaArchive/public-documentation/wiki/Conspectus#site-upsite-down)
 * Disk Usage
 * Ingest Date
 * File count

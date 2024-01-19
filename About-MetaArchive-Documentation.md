@@ -9,7 +9,7 @@
 
 ## Where to find the documentation you need:
 
-* **General information** about MetaArchive and Distributed Digital Preservation can be found on the **[website](https://metaarchive.org/)** (although editable versions are in [Google Drive](https://drive.google.com/drive/folders/0B7Rd1873z4DUenA4RExmMklBVms?resourcekey=0-NN0k7D8NG24cN5vOOII3Sg))  
+* **General information** about MetaArchive and Distributed Digital Preservation can be found on the **[website](https://metaarchive.org/)** (although versions editable by members are in [Google Drive](https://drive.google.com/drive/folders/0B7Rd1873z4DUenA4RExmMklBVms?resourcekey=0-NN0k7D8NG24cN5vOOII3Sg))  
 
 	+ [Mission/History/Members/Governance/Committees/Staff](https://metaarchive.org/about/)
 	+ [Distributed Digital Preservation](https://metaarchive.org/how-ddp-works/)

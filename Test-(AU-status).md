@@ -1,1 +1,1 @@
-**Test** (AU status) If the status of an Archival Unit is shown as 'Test', the AU is ready to be tested in the MetaArchive Test Network.
+If the status of an [AU](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) is shown as 'Test', the AU is ready to be tested in the MetaArchive Test Network.

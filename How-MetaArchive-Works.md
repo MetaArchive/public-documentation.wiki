@@ -21,7 +21,7 @@ For some collections, [Content Preparation](https://github.com/MetaArchive/publi
 2. The **Content Owner** prepares (or stages) content for preservation by:
 	* making content accessible in a firewalled web hosted directory;
 	* organizing content so that document files and metadata can be harvested together by LOCKSS caches; and
-	* discussing with the MetaArchive central staff, when needed, how to harvest content files and METS/OAI metadata from a database backed institutional repository (ContentDM, DSPACE, homegrown, etc.)
+	* discussing with the MetaArchive central staff, when needed, how to harvest content files and METS/OAI metadata from a database backed institutional repository (CONTENTdm, DSPACE, homegrown, etc.)
 3. The **Content Owner** prepares a collection description in the MetaArchive's Conspectus tool:
 	* gives the collection a title and archive designation;
 	* enters the source URL (base\_url) for the web hosted directory (see above); and

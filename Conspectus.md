@@ -95,7 +95,7 @@ The status of an Archival Unit (AU) indicates whether it is ready to be tested o
 
 #### Retest
 
-* *What this means:*The plugin for this AU has been modified and the AU should be retested in the test network. 'Retest' AUs cannot be deleted.
+* *What this means:* The plugin for this AU has been modified and the AU should be retested in the test network. 'Retest' AUs cannot be deleted.
 * *Permitted status changes by user group:*
 	+ Editor: None.
 	+ Superuser: "Retest" to "Preserved." "Retest" to "Retired."

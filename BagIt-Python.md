@@ -28,4 +28,4 @@ Advantages and Limitations
 MetaArchive members who are using and can answer questions
 ----------------------------------------------------------
 
-* Penn State University
+* See [Who Uses What](https://github.com/MetaArchive/public-documentation/wiki/Who-Uses-What).

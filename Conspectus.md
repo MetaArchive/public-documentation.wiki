@@ -103,11 +103,11 @@ The status of an Archival Unit (AU) indicates whether it is ready to be tested o
 
 #### Retired
 
-* *What this means:*The AU will no longer be preserved in the MetaArchive production network. "Retired" AUs cannot be deleted.
+* *What this means:* The AU will no longer be preserved in the MetaArchive production network. "Retired" AUs cannot be deleted.
 * *Permitted status changes by user group:*
 	+ Editor: None.
 	+ Superuser: None.
-* *Interaction with LOCKSS:*When an AU's status is changed to "Retired" it is removed from the LOCKSS title database for the production network. This does not, however, remove the AU from any of the caches in the network.
+* *Interaction with LOCKSS:* When an AU's status is changed to "Retired" it is removed from the LOCKSS title database for the production network. This does not, however, remove the AU from any of the caches in the network.
 
 ### Site Up/Site Down
 
@@ -115,7 +115,7 @@ Sometimes content becomes unavailable at the originating base\_url after Archiva
 
 #### Site Up
 
-* *What this means:*The AU is still crawlable at the same location. If any updates are made to the AU, LOCKSS will crawl the new content.
+* *What this means:* The AU is still crawlable at the same location. If any updates are made to the AU, LOCKSS will crawl the new content.
 * *Interaction with* *LOCKSS:* LOCKSS will continue to try to crawl the content as long as it is marked as "Site Up.'" If an AU is marked as "Site Up" and it is no longer in the same location, the Last Crawl Result will be a Fetch Error in the LOCKSS GUI every time it tries to recrawl the content.
 
 #### Site Down

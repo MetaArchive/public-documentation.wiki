@@ -7,10 +7,10 @@ Bag Profile
 -----------
 
 * To create a Bag, you must also create a Bag profile. This profile includes essential information about the institution and Bag. This data is written by the Bagger program into a text file and included in the final Bag with the original digital collection content.
-	+ sample JSON file that can be customized for your institution: [bu-profile.json](https://confluence.educopia.org/download/attachments/80248839/bu-profile.json?version=1&modificationDate=1648481860082&api=v2)
+	+ sample JSON file that can be customized for your institution: [bu-profile.json](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/Knowledge%20Base/attachments/bu-profile.json)
 	+ where it needs to be located:
 		- For Windows - Windows (C:) > Users > [username] > bagger
-		- For Mac -
+		- For Mac -[NEED TO ADD THIS INFORMATION]
 	+ *Bag Profile Metadata Elements:*
 		- Source Organization: Full official name of the member institution
 		- Organization Address: Mailing address of the member institution

@@ -4,7 +4,7 @@ A **staging server** is a location where [archival units](/public-documentation/
 
 **Staging Server/Web Server/Harvest Server** - A server that is open to the public or controlled access for the MA network to be used for crawling the content.  MetaArchive members add content to a staging server where it is harvested first for testing, and, once a test crawl is successful, the content is harvested from the staging server into 5 of the MetaArchive network’s LOCKSS servers.
 
-![Ingest_02.png](attachments/Ingest_02.png)
+![Ingest](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/Ingest_02.png)
 
 ## Setting up an Amazon S3 bucket as a MetaArchive staging server
 

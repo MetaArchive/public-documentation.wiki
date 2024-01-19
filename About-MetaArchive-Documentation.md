@@ -16,7 +16,7 @@
 	+ [How and Why to Join MA](https://metaarchive.org/join-us/)
 	+ [Documentation (Charter/Member Agreement/Tech Specs/Governance/Audit/20 Cost Qs/Audit/Policy Template)/Workflows/Publications/Presentations/R&D/For Members](https://metaarchive.org/documentation-resources/)
 	+ [News and Events](https://metaarchive.org/category/news-events/)
-	+ MetaArchive Q/A
+	+ MetaArchive Q/A (Airtable)
 		- [Ask a Question](https://bit.ly/AskMetaArchive)
 		- [Answer a Question](https://bit.ly/AnswerMetaArchive)
 		- [See answers](https://bit.ly/MetaArchiveQandA)

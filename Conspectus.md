@@ -15,7 +15,7 @@ All of the various Conspectus elements can be accessed via the sidebar menu.
 
 ### Content Providers
 
-Each MetaArchive Member is considered a Content Provider and is listed in the Conspectus by emblem, acronym, name and Plugin prefix string. The number of Plugins and Collections is also listed for each Content Provider. Members who have left the Cooperative will be listed as (Retired). When a Member logs into the Conspectus they will see their Content Provider Details, which includes a list of all of their own Collections and Plugins, and a Retired status of 'True' or 'False'. If the Member is in good standing and has not left the Cooperative, that status will be 'False'.
+Each MetaArchive Member is considered a Content Provider and is listed in the Conspectus by emblem, acronym, name and Plugin prefix string. The number of Plugins and Collections is also listed for each Content Provider. Members who have left the Cooperative will be listed as (Retired). When a Member logs into the Conspectus they will see their Content Provider Details, which includes a list of all of their own Collections and Plugins, and a Retired status of "True" or "False." If the Member is in good standing and has not left the Cooperative, that status will be 'False'.
 
 A list of all Content Providers is available here: <http://conspectus.metaarchive.org/content_providers>.
 

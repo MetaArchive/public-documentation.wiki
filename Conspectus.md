@@ -15,7 +15,7 @@ All of the various Conspectus elements can be accessed via the sidebar menu.
 
 ### Content Providers
 
-Each MetaArchive Member is considered a Content Provider and is listed in the Conspectus by emblem, acronym, name and Plugin prefix string. The number of Plugins and Collections is also listed for each Content Provider. Members who have left the Cooperative will be listed as (Retired). When a Member logs into the Conspectus they will see their Content Provider Details, which includes a list of all of their own Collections and Plugins, and a Retired status of "True" or "False." If the Member is in good standing and has not left the Cooperative, that status will be 'False'.
+Each MetaArchive Member is considered a Content Provider and is listed in the Conspectus by emblem, acronym, name and Plugin prefix string. The number of Plugins and Collections is also listed for each Content Provider. Members who have left the Cooperative will be listed as (Retired). When a Member logs into the Conspectus they will see their Content Provider Details, which includes a list of all of their own Collections and Plugins, and a Retired status of "True" or "False." If the Member is in good standing and has not left the Cooperative, that status will be "False."
 
 A list of all Content Providers is available here: <http://conspectus.metaarchive.org/content_providers>.
 
@@ -31,15 +31,15 @@ Collections are associated with various Archives.
 
 As described above, a Member's Collections are listed on their Content Provider Details page. Clicking on any Collection in the list brings the Member to a Collection Details page. This page provides information about the Collection's Title, Archive, Plugin, Base URL, Description, and Repository Type.
 
-All of the above information is provided to the Conspectus by clicking on the 'New Collection' link in the sidebar. The Member is presented with a form to supply the relevant entries for the information. Once created Members can edit certain Collection information by visiting the 'Edit Collection' button at the top of the Collection Details page.
+All of the above information is provided to the Conspectus by clicking on the "New Collection" link in the sidebar. The Member is presented with a form to supply the relevant entries for the information. Once created Members can edit certain Collection information by visiting the 'Edit Collection' button at the top of the Collection Details page.
 
-Once a Plugin is added to a Collection, Archival Units can be defined from the Collection Details page. This is available via the 'Manage Archival Units' button at the bottom of the page (more on Archival Units below).
+Once a Plugin is added to a Collection, Archival Units can be defined from the Collection Details page. This is available via the "Manage Archival Units" button at the bottom of the page (more on Archival Units below).
 
 The Plugin XML can also be viewed on the Collection Details page by visiting the appropriate tab.
 
-Metadata that has been supplied via the forthcoming 'Metadata Editor' (Late 2015) is also able to be viewed on the Collection Details page.
+Metadata that has been supplied via the forthcoming "Metadata Editor" (Late 2015) is also able to be viewed on the Collection Details page.
 
-A Member can view all of their Collections by clicking on 'My Collections' in the left sidebar.
+A Member can view all of their Collections by clicking on "My Collections" in the left sidebar.
 
 A list of all Collections defined in the Conspectus is available here: <http://conspectus.metaarchive.org/collections>.
 
@@ -47,9 +47,9 @@ A list of all Collections defined in the Conspectus is available here: <http://
 
 The instructions to harvest Collections, or Archival Units of Collections, are contained in a Plugin. A Plugin defines the start URL of a web crawl and the crawl's filter rules in terms of parameter values, such as base\_url, volume\_name, year, etc. Each collection has only one Plugin but a Plugin can be re-used for multiple different collections. In other words, a Plugin's crawl rules can be helpful for harvesting different collections if they are organized and hosted the same way (e.g., in DSpace or Fedora, etc.).
 
-Plugins are used to define Archival Units in Collections via the 'Manage AUs' action provided for individual Collections. If a plugin requires parameters beyond **base\_url** users are prompted to provide values. If a Plugin does not require any additional parameter values, 'Manage AUs' simply creates an Archival Unit without prompting for any values. Collections that use such Plugins will contain only a single Archival Unit.
+Plugins are used to define Archival Units in Collections via the "Manage AUs" action provided for individual Collections. If a plugin requires parameters beyond **base\_url** users are prompted to provide values. If a Plugin does not require any additional parameter values, "Manage AUs" simply creates an Archival Unit without prompting for any values. Collections that use such Plugins will contain only a single Archival Unit.
 
-Content Providers can upload a Plugin or create a new Plugin from a template under the 'New Plugin' link in the sidebar menu. Content Providers can view their created plugins by visiting the 'My Plugins' link in the sidebar menu.
+Content Providers can upload a Plugin or create a new Plugin from a template under the "New Plugin" link in the sidebar menu. Content Providers can view their created plugins by visiting the "My Plugins" link in the sidebar menu.
 
 All Plugins are associated with a Content Provider (e.g., a university) when they are created. The Conspectus requires that Plugin names begin with the plugin\_prefix of its Content Provider. For example, all Plugins from Auburn University have the Plugin prefix *edu.auburn*. All universities begin with "edu". All non-universities begin with "org".
 
@@ -63,7 +63,7 @@ Collections that are comprised of more than one part are described in LOCKSS jar
 
 For each Archival Unit, the Conspectus prompts the user to enter values for all additional parameters beyond the base\_url parameter that the Collection's Plugin requires.
 
-Archival Units for a Collection are managed by navigating to the Collection, choosing the Archival Units tab, and then choosing the 'Manage Archival Units' button at the bottom of the page.
+Archival Units for a Collection are managed by navigating to the Collection, choosing the Archival Units tab, and then choosing the "Manage Archival Units" button at the bottom of the page.
 
 ### Archival Unit Status
 
@@ -71,57 +71,57 @@ The status of an Archival Unit (AU) indicates whether it is ready to be tested o
 
 #### Draft
 
-* *What this means:* The AU is not yet ready to be tested. An AU always starts with a status of 'Draft.'
+* *What this means:* The AU is not yet ready to be tested. An AU always starts with a status of "Draft."
 * *Permitted status changes by user group:* 
 	+ Editor: 'Draft' to 'Test.' Can delete.
 	+ Superuser: Same permissions as Editor.
-* *Interaction with LOCKSS:*AUs with a 'Draft' status have no impact on LOCKSS and there are no changes made to either LOCKSS title database.
+* *Interaction with LOCKSS:*AUs with a "Draft" status have no impact on LOCKSS and there are no changes made to either LOCKSS title database.
 
 #### Test
 
 * *What this means:* The AU is ready to be tested in the MetaArchive test network.
 * *Permitted status changes by user group:*
-	+ Editor: 'Test' to 'Draft.' Can delete.
-	+ Superuser: Same permissions as Editor PLUS 'Test' to 'Preserved'
-* *Interaction with LOCKSS:* When an AU's status is changed to 'Test' and Central Staff run the update script on the admin server, the AU definition is added to the LOCKSS title database for the test network.
+	+ Editor: "Test" to "Draft." Can delete.
+	+ Superuser: Same permissions as Editor PLUS "Test" to "Preserved"
+* *Interaction with LOCKSS:* When an AU's status is changed to "Test" and Central Staff run the update script on the admin server, the AU definition is added to the LOCKSS title database for the test network.
 
 #### Preserved
 
-* *What this means:* The AU is ready to be preserved in the MetaArchive production network, ***or*** it is already preserved in the MetaArchive production network. In Conspectus, viewing the [preservation status records (PSRs)](https://github.com/MetaArchive/public-documentation/wiki/PSR-%E2%80%90-Preservation-Status-Record) will show how many copies are in the network, indicating whether it was recently set to "Preserved" or whether it has already replicated across the network and is fully preserved. This is generally the final state of an AU. 'Preserved' AUs cannot be deleted, and once an AU status has been changed to 'Preserved' it can never be deleted in Conspectus.
+* *What this means:* The AU is ready to be preserved in the MetaArchive production network, ***or*** it is already preserved in the MetaArchive production network. In Conspectus, viewing the [preservation status records (PSRs)](https://github.com/MetaArchive/public-documentation/wiki/PSR-%E2%80%90-Preservation-Status-Record) will show how many copies are in the network, indicating whether it was recently set to "Preserved" or whether it has already replicated across the network and is fully preserved. This is generally the final state of an AU. "Preserved" AUs cannot be deleted, and once an AU status has been changed to "Preserved" it can never be deleted in Conspectus.
 * *Permitted status changes by user group:* 
 	+ Editor: None.
-	+ Superuser: 'Preserved' to 'Retired.' 'Preserved' to 'Retest.'
-* *Interaction with LOCKSS:* When an AU's status is changed to 'Preserved' and Central Staff run the update script on the admin server, the AU definition is added to the LOCKSS title database for the production network.
+	+ Superuser: "Preserved" to "Retired." "Preserved" to "Retest."
+* *Interaction with LOCKSS:* When an AU's status is changed to "Preserved" and Central Staff run the update script on the admin server, the AU definition is added to the LOCKSS title database for the production network.
 
 #### Retest
 
 * *What this means:*The plugin for this AU has been modified and the AU should be retested in the test network. 'Retest' AUs cannot be deleted.
 * *Permitted status changes by user group:*
 	+ Editor: None.
-	+ Superuser: 'Retest' to 'Preserved.' 'Retest' to 'Retired.'
-* *Interaction with LOCKSS:* When an AU's status is changed to 'Retest' and Central Staff run the update script on the admin server, the AU definition is added to the LOCKSS title database for the test network.
+	+ Superuser: "Retest" to "Preserved." "Retest" to "Retired."
+* *Interaction with LOCKSS:* When an AU's status is changed to "Retest" and Central Staff run the update script on the admin server, the AU definition is added to the LOCKSS title database for the test network.
 
 #### Retired
 
-* *What this means:*The AU will no longer be preserved in the MetaArchive production network. 'Retired' AUs cannot be deleted.
+* *What this means:*The AU will no longer be preserved in the MetaArchive production network. "Retired" AUs cannot be deleted.
 * *Permitted status changes by user group:*
 	+ Editor: None.
 	+ Superuser: None.
-* *Interaction with LOCKSS:*When an AU's status is changed to 'Retired' it is removed from the LOCKSS title database for the production network. This does not, however, remove the AU from any of the caches in the network.
+* *Interaction with LOCKSS:*When an AU's status is changed to "Retired" it is removed from the LOCKSS title database for the production network. This does not, however, remove the AU from any of the caches in the network.
 
 ### Site Up/Site Down
 
-Sometimes content becomes unavailable at the originating base\_url after Archival Unit content has been ingested in a LOCKSS network. In these cases the 'Up/Down' property of Archival Units should be set to 'Site Down'. This setting should only be used after an Archival Unit is fully preserved and can only be done by a superuser. If a member removes content from staging, they should first inform Central Staff so that they can change the property to 'Site Down.'
+Sometimes content becomes unavailable at the originating base\_url after Archival Unit content has been ingested in a LOCKSS network. In these cases the "Up/Down" property of Archival Units should be set to "Site Down." This setting should only be used after an Archival Unit is fully preserved and can only be done by a superuser. If a member removes content from staging, they should first inform Central Staff so that they can change the property to "Site Down."
 
 #### Site Up
 
 * *What this means:*The AU is still crawlable at the same location. If any updates are made to the AU, LOCKSS will crawl the new content.
-* *Interaction with* *LOCKSS:* LOCKSS will continue to try to crawl the content as long as it is marked as 'Site Up.' If an AU is marked as 'Site Up' and it is no longer in the same location, the Last Crawl Result will be a Fetch Error in the LOCKSS GUI every time it tries to recrawl the content.
+* *Interaction with* *LOCKSS:* LOCKSS will continue to try to crawl the content as long as it is marked as "Site Up.'" If an AU is marked as "Site Up" and it is no longer in the same location, the Last Crawl Result will be a Fetch Error in the LOCKSS GUI every time it tries to recrawl the content.
 
 #### Site Down
 
 * *What this means:* The AU is no longer crawlable at the same location (often because it has been removed to free up storage space on the staging server).
-* *Interaction with LOCKSS:* LOCKSS will no longer try to crawl the content. In the LOCKSS GUI, the Last Crawl Result will be 'No longer crawled.'  The following property will be added to the AU definition in the LOCKSS title database:
+* *Interaction with LOCKSS:* LOCKSS will no longer try to crawl the content. In the LOCKSS GUI, the Last Crawl Result will be "No longer crawled."  The following property will be added to the AU definition in the LOCKSS title database:
 
 
 

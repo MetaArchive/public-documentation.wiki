@@ -3,7 +3,7 @@
 Create Archival Units (AUs)
 ===========================
 
-Divide a large collection, if necessary, into groupings called [Archival Units](/public-documentation/MetaArchive Cooperative/Knowledge Base/Archival Units (AUs)) (typically between 1GB-300GB).  Archival Unit groupings may correspond to publication years, to file formats, to topic strings, etc. 
+Divide a large collection, if necessary, into groupings called [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) (typically between 1GB-300GB).  Archival Unit groupings may correspond to publication years, to file formats, to topic strings, etc. 
 
 If you haven't already, [prep your content for ingest](/public-documentation/MetaArchive Cooperative/Technical Workflows/Prepare Content for Ingest):
 
@@ -13,7 +13,7 @@ If you haven't already, [prep your content for ingest](/public-documentation/Met
 
 Once your content is prepped, follow the optional and required steps described below to create AUs:
 
-1. Optionally, check for junk system files using the [find-bad-files.py](/public-documentation/MetaArchive Cooperative/Technical Workflows/Ingest Content/Using the BagIt find-bad-files.py Script) script.
+1. Optionally, check for junk system files using the [find-bad-files.py](https://github.com/MetaArchive/public-documentation/wiki/Using-the-BagIt-find%E2%80%90bad%E2%80%90files.py-Script) script.
 2. Optionally, use a file archiver to [zip/tar](/public-documentation/MetaArchive Cooperative/Knowledge Base/Serialization) the file.
 3. Optionally, use lossless compression to reduce the storage footprint of the AU.
 4. Optionally, bag content – MetaArchive supports [BagIt](/public-documentation/MetaArchive Cooperative/Knowledge Base/Bags and Bagging)-based ingests.

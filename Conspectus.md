@@ -1,4 +1,4 @@
-The Conspectus is the MetaArchive's collection management tool. The Conspectus tool is accessible at **[http://conspectus.metaarchive.org](http://conspectus.metaarchive.org/)**.
+The Conspectus is the MetaArchive's collection management tool. The Conspectus tool is accessible at **[https://conspectus.metaarchive.org/](http://conspectus.metaarchive.org/)**.
 
 * It maintains the metadata and preservation status information of preserved (or to be preserved) collections that are relevant to the library (or any partner institution), as well as LOCKSS-specific metadata (managing the [LOCKSS Title database "titledb"](https://github.com/MetaArchive/public-documentation/wiki/titledb-%E2%80%90-Title-Database)).
 * The Conspectus offers a Graphical User Interface so Members can create, update, and maintain their collections and their collection descriptions.
@@ -9,7 +9,7 @@ The MetaArchive Cooperative already has many Conspectus entries. Please review s
 ## Conspectus Overview
 
 
-This page provides an overview of how the Conspectus organizes its data. The Conspectus supports multiple Archives. Each Archive holds Collections, which contain Archival Units, that are created via a Plugin. Content Providers (MetaArchive Members) use the Conspectus to create Collections and assign them to various Archives.
+This page provides an overview of how the Conspectus organizes its data. The Conspectus supports multiple Archives. Each Archive holds [Collections](https://github.com/MetaArchive/public-documentation/wiki/Collection), which contain [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)), that are created via a [Plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin). Content Providers (MetaArchive Members) use the Conspectus to create Collections and assign them to various Archives.
 
 All of the various Conspectus elements can be accessed via the sidebar menu.
 
@@ -17,13 +17,13 @@ All of the various Conspectus elements can be accessed via the sidebar menu.
 
 Each MetaArchive Member is considered a Content Provider and is listed in the Conspectus by emblem, acronym, name and Plugin prefix string. The number of Plugins and Collections is also listed for each Content Provider. Members who have left the Cooperative will be listed as (Retired). When a Member logs into the Conspectus they will see their Content Provider Details, which includes a list of all of their own Collections and Plugins, and a Retired status of "True" or "False." If the Member is in good standing and has not left the Cooperative, that status will be "False."
 
-A list of all Content Providers is available here: <http://conspectus.metaarchive.org/content_providers>.
+A list of all Content Providers is available here: <https://conspectus.metaarchive.org/content_providers>.
 
 ### Archives
 
 Collections are grouped together within Archives. Each Archive is identified by a title and each has a description. Archives are defined by the MetaArchive Content Committee and are used to designate collections of similar type (e.g., genre or subject) from across the entire MetaArchive membership. Archives do not functionally control or govern preservation operations in the network. You can think of Archives rather as a cataloging feature that helps to display collections with affinity in the Conspectus.
 
-A list of all Archives is available here: <http://conspectus.metaarchive.org/archives>
+A list of all Archives is available here: <https://conspectus.metaarchive.org/archives>.
 
 ### Collections
 
@@ -37,11 +37,11 @@ Once a Plugin is added to a Collection, Archival Units can be defined from the C
 
 The Plugin XML can also be viewed on the Collection Details page by visiting the appropriate tab.
 
-Metadata that has been supplied via the forthcoming "Metadata Editor" (Late 2015) is also able to be viewed on the Collection Details page.
+Metadata that has been supplied via the "Metadata Editor" is also able to be viewed on the Collection Details page.
 
 A Member can view all of their Collections by clicking on "My Collections" in the left sidebar.
 
-A list of all Collections defined in the Conspectus is available here: <http://conspectus.metaarchive.org/collections>.
+A list of all Collections defined in the Conspectus is available here: <https://conspectus.metaarchive.org/collections>.
 
 ### Plugins
 
@@ -55,7 +55,7 @@ All Plugins are associated with a Content Provider (e.g., a university) when the
 
 Users can modify and re-upload Plugins as many times as needed so long as no Collection uses the given Plugin to define Archival Units. All Plugins know which Collections they support.
 
-A list of all Plugins is available here: <http://conspectus.metaarchive.org/plugins>
+A list of all Plugins is available here: <https://conspectus.metaarchive.org/plugins>.
 
 ### Archival Units
 
@@ -75,15 +75,15 @@ The status of an Archival Unit (AU) indicates whether it is ready to be tested o
 * *Permitted status changes by user group:* 
 	+ Editor: 'Draft' to 'Test.' Can delete.
 	+ Superuser: Same permissions as Editor.
-* *Interaction with LOCKSS:*AUs with a "Draft" status have no impact on LOCKSS and there are no changes made to either LOCKSS title database.
+* *Interaction with LOCKSS:* AUs with a "Draft" status have no impact on LOCKSS and there are no changes made to either LOCKSS title database.
 
 #### Test
 
 * *What this means:* The AU is ready to be tested in the MetaArchive test network.
 * *Permitted status changes by user group:*
 	+ Editor: "Test" to "Draft." Can delete.
-	+ Superuser: Same permissions as Editor PLUS "Test" to "Preserved"
-* *Interaction with LOCKSS:* When an AU's status is changed to "Test" and Central Staff run the update script on the admin server, the AU definition is added to the LOCKSS title database for the test network.
+	+ Superuser: Same permissions as Editor PLUS "Test" to "Preserved."
+* *Interaction with LOCKSS:* When an AU's status is changed to "Test" and [Central Staff](https://github.com/MetaArchive/public-documentation/wiki/Central-Staff) run the update script on the admin server, the AU definition is added to the LOCKSS title database for the test network.
 
 #### Preserved
 

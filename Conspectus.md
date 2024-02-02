@@ -16,7 +16,7 @@ You can read this page and then follow our [Ingest Content technical workflow](
 
 ### Collections
 
-Collections are associated with various [Archives](https://github.com/MetaArchive/public-documentation/wiki/Archives).
+[Collections](https://github.com/MetaArchive/public-documentation/wiki/Collection) are associated with various [Archives](https://github.com/MetaArchive/public-documentation/wiki/Archives).
 
 A Member's [Collections](https://github.com/MetaArchive/public-documentation/wiki/Collection) are listed on their Content Provider Details page. Clicking on any Collection in the list brings the Member to a Collection Details page. This page provides information about the Collection's Title, Archive, Plugin, Base URL, Description, and Repository Type.
 

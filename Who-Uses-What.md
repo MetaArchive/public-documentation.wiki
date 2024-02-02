@@ -178,7 +178,7 @@ Please add/update your institution's entry below with information about each too
    <td colspan="6" data-highlight-colour="#f4f5f7" scope="colgroup" style="text-align: center;" title="Background color : Light grey 100%">
     <p title="">
      <strong>
-      <a href="/public-documentation/MetaArchive Cooperative/Knowledge Base/Archival Units (AUs)">
+      <a href="https://github.com/MetaArchive/public-documentation/wiki/AUs-%E2%80%90-Archival-Units">
        Archival Unit
       </a>
       packaging tools

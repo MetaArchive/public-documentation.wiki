@@ -165,7 +165,7 @@ The [MetaArchive Conspectus](https://conspectus.metaarchive.org) is used to crea
 	9. Select Apply Actions
 1. Add new archival units / bags to collection
 
-![image2022-9-23_14-22-17.png](attachments/image2022-9-23_14-22-17.png)
+<img alt="" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/image2022-9-23_14-22-17.png" width="500">
 
 Notify Central Staff
 --------------------
@@ -208,8 +208,8 @@ Implement the Plugin and Move the AUs to the Production Network
 	2. Run the verify script to validate the plugin. (This may take a while as it checks every plugin.)
 4. **Central Staff** updates the AU status to Preserved.  In Conspectus on the page for the AU, from the drop-down menu at the bottom select *Change selected AUs status to Preserved*(a). Then click on *Apply Actions* to update the status to Preserved (b)  
 
-	1. ![Conspectus_Change_AU_status.png](attachments/Conspectus_Change_AU_status.png)
-	2. ![Conspectus_AU_status_preserved.png](attachments/Conspectus_AU_status_preserved.png)
+	1. <img alt="" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/Conspectus_Change_AU_status.png" width="500">
+	2. <img alt="" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/Conspectus_AU_status_preserved.png" width="500">
 5. **Central Staff** manually updates the production title database by running the update script (`/home/metaarchive/admin/lockss/config/update`).
 
 Issue Call for Ingests
@@ -243,7 +243,7 @@ Monitor for Replications
 
 1. **Cache Admins** reply-all or notify [techsupport@metaarchive.org](mailto:techsupport@metaarchive.org) that they have added the AUs
 2. After two weeks, **Central Staff** monitors the status of ingests and adds the AUs to caches that have not already done so
-3. **Central Staff** monitors for [AU health (content availability, polling)](/public-documentation/MetaArchive Cooperative/Technical Workflows/MetaArchive Quality Assurance Strategy)
+3. **Central Staff** monitors for [AU health (content availability, polling)](https://github.com/MetaArchive/public-documentation/wiki/MetaArchive-Quality-Assurance-Strategy)
 4. **Central Staff** notifies the member that AUs have been ingested
 
 Clean Up Staged Content (Optional)

@@ -839,7 +839,6 @@ It may be desirable to manage some or all of these activities through a project 
  </tbody>
 </table>
 
-
 ## Prepare
 
 The [preparation of content for ingestion](https://github.com/MetaArchive/public-documentation/wiki/Prepare-Content-for-Ingest) into MetaArchive involves many steps and decisions as directories and files are arranged into archival units and packaged. The following recommendations and quality control checks for data wranglers helps members assure that the content they think they are sending is indeed the content that is sent.
@@ -863,31 +862,31 @@ Primary Role(s): content manager, network administrator
 * For new collections, always test the collection plugin in the test network first. Use the same steps below to verify AUs are being harvested and ingested into the test network as intended before establishing a collection plugin in the production network.
 * Content managers should use the [MetaArchive Ingest Form](https://airtable.com/shrnpOZrBS2FN1qyr) to initiate ingest.
 * The network administrator should [track the progress of ingest batches](https://airtable.com/shrTlGnqLIIHwbxnE) so that all steps can be completed. Information and steps to record:
-+ Total data size
-+ Number and names of archival units
-+ Assigned caches to achieve 5 replications
-+ Member and contact information
-+ Date ingest request
-+ Task completion
-- AU status updated from Stage to Test or Test to Preserved
-- LOCKSS title database updated, as necessary
-- Request sent to content managers requesting production ingest
-- Ingests as completed by content managers or network administrator
+    + Total data size
+    + Number and names of archival units
+    + Assigned caches to achieve 5 replications
+    + Member and contact information
+    + Date ingest request
+    + Task completion
+        - AU status updated from Stage to Test or Test to Preserved
+        - LOCKSS title database updated, as necessary
+        - Request sent to content managers requesting production ingest
+        - Ingests as completed by content managers or network administrator
 
-+ Date ingest completed and [progress toward completion](https://docs.google.com/spreadsheets/d/1Jjm05xzlJuJ6TSlrnumMSYjOiYiKk7V9OoCSKVUWaKY/edit?usp=sharing)
-+ AU Availability status updated in Conspectus to stop crawling (as applicable)
+    + Date ingest completed and [progress toward completion](https://docs.google.com/spreadsheets/d/1Jjm05xzlJuJ6TSlrnumMSYjOiYiKk7V9OoCSKVUWaKY/edit?usp=sharing)
+    + AU Availability status updated in Conspectus to stop crawling (as applicable)
 
 * Content Managers should examine AU’s within the network to verify contents are what is expected. This can be done in a couple ways.
-+ Non-cache hosting members can contact a network administrator to request access to another member’s cache to perform these steps. The cache should be one that ingested the AUs being reviewed. These two members are referred to as cache buddies. Ideally, the non-cache hosting members content should always be ingested by their cache buddy.
-+ The LOCKSS GUI contains two features that members can use to review AUs. Both are available when viewing an AU’s status page. (LOCKSS → Daemon Status → AU Ids (from dropdown))
-- Serve AU [[1](#)]
+    + Non-cache hosting members can contact a network administrator to request access to another member’s cache to perform these steps. The cache should be one that ingested the AUs being reviewed. These two members are referred to as cache buddies. Ideally, the non-cache hosting members content should always be ingested by their cache buddy.
+    + The LOCKSS GUI contains two features that members can use to review AUs. Both are available when viewing an AU’s status page. (LOCKSS → Daemon Status → AU Ids (from dropdown))
+        - Serve AU [[1](#)]
 * Serve AU is a feature that “replays” the harvested content as it was staged. Generally, it looks like a rendered LOCKSS manifest that you can click through to explore the content.
 * Content managers (possibly assisted by the data wrangler) should use Serve AU to verify that the ingested content is what is expected.
 
-- AU File table
+        - AU File table
 * The AU Status page includes a table of all the URLs for each file in the AU. If you click on a URL, you will see a split page, the top half will include LOCKSS metadata on the file and the bottom half will attempt to render the content.
 
-+ Conspectus contains a [feature to validate BagIt bag manifests for AUs stored in LOCKSS](https://github.com/MetaArchive/public-documentation/wiki/Content-Management-and-Monitoring). This requires you to retain a copy of the bag manifest to upload and compare.
+    + Conspectus contains a [feature to validate BagIt bag manifests for AUs stored in LOCKSS](https://github.com/MetaArchive/public-documentation/wiki/Content-Management-and-Monitoring). This requires you to retain a copy of the bag manifest to upload and compare.
 
 ## Monitor and Repair
 
@@ -896,35 +895,35 @@ Active preservation is a key characteristic of digital preservation. LOCKSS’ p
 Primary Role(s): network administrator, content manager, server administrator
 
 * On a monthly basis:
-+ A network administrator should review network monitoring tools (Cache Manager, Nagios, PLN Monitor) to identify issues and create related tasks for the technical team or others. Potential issues include:
-- Blocked critical ports/services (LCAP, SSH)
-- Unavailable caches
-- Expired TLS/SSL certificates
-- DNS resolution issues
-- Disk space under 1 TB
-- RAID errors
+    + A network administrator should review network monitoring tools (Cache Manager, Nagios, PLN Monitor) to identify issues and create related tasks for the technical team or others. Potential issues include:
+        - Blocked critical ports/services (LCAP, SSH)
+        - Unavailable caches
+        - Expired TLS/SSL certificates
+        - DNS resolution issues
+        - Disk space under 1 TB
+        - RAID errors
 
-+ The server administrator should apply any updates to the cache operating system and review access logs for any signs of unauthorized access. Some of this may be automated.
+    + The server administrator should apply any updates to the cache operating system and review access logs for any signs of unauthorized access. Some of this may be automated.
 
 * On a quarterly basis:
-+ A network administrator should review ingests from the past three-months to see if any updates are necessary in Conspectus for AU Status or Site Availability.
-+ A content manager should review polling quorums to ensure a 70% threshold is achieved. Due to LOCKSS’ crawling nature and depending on the availability and manner in which content is published to the web, there may be small inconsequential differences in the harvested content across caches that will cause polls less than 100% agreement.
+    + A network administrator should review ingests from the past three-months to see if any updates are necessary in Conspectus for AU Status or Site Availability.
+    + A content manager should review polling quorums to ensure a 70% threshold is achieved. Due to LOCKSS’ crawling nature and depending on the availability and manner in which content is published to the web, there may be small inconsequential differences in the harvested content across caches that will cause polls less than 100% agreement.
 
 * On an annual basis:
-+ A network administrator should initiate an annual audit of content preserved in MetaArchive’s production LOCKSS network. Some of this is a data collection activity that can be automated while other parts require manual action. The audit should be a 5% random sample of AUs being preserved. Any issues discovered should be addressed; if any patterns are found they should be documented and discussed. [Sample audit log](https://docs.google.com/spreadsheets/d/1hgTuZPb7SkfSfNh-csU8RhcLAbbAUg2xs_qPgu5e9Jc/edit?usp=sharing).
+    + A network administrator should initiate an annual audit of content preserved in MetaArchive’s production LOCKSS network. Some of this is a data collection activity that can be automated while other parts require manual action. The audit should be a 5% random sample of AUs being preserved. Any issues discovered should be addressed; if any patterns are found they should be documented and discussed. [Sample audit log](https://docs.google.com/spreadsheets/d/1hgTuZPb7SkfSfNh-csU8RhcLAbbAUg2xs_qPgu5e9Jc/edit?usp=sharing).
 - For each AU, the following data should be gathered
-* AU Name
-* Plugin
-* [AU Status](https://github.com/MetaArchive/public-documentation/wiki/Conspectus#archival-unit-status)
-* [Site Availability](https://github.com/MetaArchive/public-documentation/wiki/Conspectus#site-upsite-down)
-* Disk Usage
-* Ingest Date
-* File count
-* Replication count and location of each.
+    * AU Name
+    * Plugin
+    * [AU Status](https://github.com/MetaArchive/public-documentation/wiki/Conspectus#archival-unit-status)
+    * [Site Availability](https://github.com/MetaArchive/public-documentation/wiki/Conspectus#site-upsite-down)
+    * Disk Usage
+    * Ingest Date
+    * File count
+    * Replication count and location of each.
 
 - For each AU replication, the following should be recorded:
-* Poll status
-* Results of [content examination](https://docs.google.com/document/d/1KDeSbc4npS34Me03tNr3BTVhGAmnIpNlIdAE763EpQ8/edit#bookmark=id.w93as8vkirf3) (Good, Bad, Questionable)
+    * Poll status
+    * Results of [content examination](https://docs.google.com/document/d/1KDeSbc4npS34Me03tNr3BTVhGAmnIpNlIdAE763EpQ8/edit#bookmark=id.w93as8vkirf3) (Good, Bad, Questionable)
 
 + Server administrators who have automated systems or tools for updating and monitoring caches should review configurations for any required updates due to infrastructure changes.
 

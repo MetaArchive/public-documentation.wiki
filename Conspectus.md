@@ -8,10 +8,11 @@ The MetaArchive Cooperative already has many Conspectus entries. Please review s
 
 ## Conspectus Overview
 
-
 This page provides an overview of how the Conspectus organizes its data. The Conspectus supports multiple Archives. Each Archive holds [Collections](https://github.com/MetaArchive/public-documentation/wiki/Collection), which contain [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)), that are created via a [Plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin). Content Providers (MetaArchive Members) use the Conspectus to create Collections and assign them to various Archives.
 
 All of the various Conspectus elements can be accessed via the sidebar menu.
+
+You can read this page and then follow our [Ingest Content](https://github.com/MetaArchive/public-documentation/wiki/Ingest-Content) to get started using the Conspectus for your collections.
 
 ### Content Providers
 
@@ -132,12 +133,4 @@ Sometimes content becomes unavailable at the originating base\_url after Archiva
 </property>
 ```
 
-This answers the AirTable Question "[What does "Site Up" mean in Conspectus?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/rec9s3rGvaXjOTccS)" and provides some context for the AirTable Question "[Do any of our members have active AUs that are being added to?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/recA1xrOHQRyjHt5c)"  
-
-
-This page provides an overview of how the Conspectus organizes its data. The Conspectus supports multiple Archives. Each Archive holds Collections, which contain Archival Units, that are created via a Plugin. Content Providers (MetaArchive Members) use the Conspectus to create Collections and assign them to various Archives.
-
-All of the various Conspectus elements can be accessed via the sidebar menu.
-
-You can read this page and then follow our [Conspectus How-To](https://wiki.metaarchive.org/metawiki/index.php/ConspectusHowTo "ConspectusHowTo") to get started using the Conspectus for your collections.
-
+This answers the AirTable Question "[What does "Site Up" mean in Conspectus?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/rec9s3rGvaXjOTccS)" and provides some context for the AirTable Question "[Do any of our members have active AUs that are being added to?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/recA1xrOHQRyjHt5c)"

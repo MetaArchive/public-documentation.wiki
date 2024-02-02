@@ -5,7 +5,7 @@
 Create Archival Units (AUs)
 ===========================
 
-Divide a large collection, if necessary, into groupings called [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) (typically between 1GB-300GB).  Archival Unit groupings may correspond to publication years, to file formats, to topic strings, etc. 
+Divide a large collection, if necessary, into groupings called [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/AUs-%E2%80%90-Archival-Units) (typically between 1GB-300GB).  Archival Unit groupings may correspond to publication years, to file formats, to topic strings, etc. 
 
 If you haven't already, [prep your content for ingest](https://github.com/MetaArchive/public-documentation/wiki/Prepare-Content-for-Ingest):
 

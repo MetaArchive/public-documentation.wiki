@@ -1,1 +1,1 @@
-**Proxy Crawling** is a method of copying AUs across the network when the content is no longer available on its staging server.
+**Proxy Crawling** is a method of copying [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) across the network when the content is no longer available on its staging server.

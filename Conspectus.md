@@ -18,7 +18,7 @@ You can read this page and then follow our [Ingest Content technical workflow](
 
 [Collections](https://github.com/MetaArchive/public-documentation/wiki/Collection) are associated with various [Archives](https://github.com/MetaArchive/public-documentation/wiki/Archives).
 
-A Member's [Collections](https://github.com/MetaArchive/public-documentation/wiki/Collection) are listed on their Content Provider Details page. Clicking on any Collection in the list brings the Member to a Collection Details page. This page provides information about the Collection's Title, Archive, Plugin, Base URL, Description, and Repository Type.
+A Member's Collections are listed on their Content Provider Details page. Clicking on any Collection in the list brings the Member to a Collection Details page. This page provides information about the Collection's Title, Archive, Plugin, Base URL, Description, and Repository Type.
 
 All of the above information is provided to the Conspectus by clicking on the "New Collection" link in the sidebar. The Member is presented with a form to supply the relevant entries for the information. Once created Members can edit certain Collection information by visiting the 'Edit Collection' button at the top of the Collection Details page.
 

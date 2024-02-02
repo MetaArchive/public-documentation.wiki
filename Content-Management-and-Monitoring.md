@@ -34,22 +34,19 @@ There are two routes to viewing the content of an archival unit on a particular 
 	1. Log into your cache's user interface
 	2. Select **Daemon Status**
 
-![image2022-11-11_15-37-42.png](attachments/image2022-11-11_15-37-42.png)
+<img alt="" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/image2022-11-11_15-37-42.png" width="500">
 
 1. 1. Choose 'Archival Units' in the drop down list of available status tables
 
-![image2022-11-11_15-39-20.png](attachments/image2022-11-11_15-39-20.png)
+<img alt="" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/image2022-11-11_15-39-20.png" width="500">
 
 1. 1. Find the archival unit whose contents you would like to list and click on its link
 
-![image2022-11-11_15-40-51.png](attachments/image2022-11-11_15-40-51.png)
+<img alt="" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/image2022-11-11_15-40-51.png" width="500">
 
 1. 1. The page's bottom contains the list of files (broken up into a sequence of pages with 100 files each for large AUs). You can click on the file names to see the contents. Please note though that relative links do not work in this setting. The page also contains the link 'URL list' which points to a plain text list of file contained in the AU.
 
-![image2022-11-11_15-57-34.png](attachments/image2022-11-11_15-57-34.png)
-
-  
-
+<img alt="" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/image2022-11-11_15-57-34.png" width="500">
 
 1. Activate the AUDIT Proxy on the preserving cache and browse contents in your web browser <!-- RH: see <https://wiki.metaarchive.org/metawiki/index.php/HowToAuditProxyAUContent> -->
 

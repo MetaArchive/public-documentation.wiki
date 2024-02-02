@@ -1,4 +1,6 @@
-[Ingest Workflow Diagram](https://drive.google.com/file/d/1SRV6Lm0FUsFfNAz5er_Gkwaiyj57XlZV/view)
+<img src="https://github.com/MetaArchive/public-documentation/blob/main/assets/css/MetaArchive_Ingest_Workflow_start.png" alt="The first section of the MetaArchive Ingest Workflow" width="700"/>
+
+[MetaArchive Ingest Workflow on Google Drive](https://drive.google.com/file/d/1SRV6Lm0FUsFfNAz5er_Gkwaiyj57XlZV/view)
 
 Create Archival Units (AUs)
 ===========================

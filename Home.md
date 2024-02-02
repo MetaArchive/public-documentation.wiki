@@ -20,7 +20,7 @@ Welcome to the MetaArchive Public Documentation wiki!
         * [Recover Content](https://github.com/MetaArchive/public-documentation/wiki/Recover-Content)
     * [Knowledge Base](https://github.com/MetaArchive/public-documentation/wiki/Knowledge-Base)
         * [AUID - Archival Unit ID](https://github.com/MetaArchive/public-documentation/wiki/AUID-%E2%80%90-Archival-Unit-ID)
-        * [Archival Units (AUs)](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs))
+        * [AUs - Archival Units](https://github.com/MetaArchive/public-documentation/wiki/AUs-%E2%80%90-Archival-Units)
         * [Archives](https://github.com/MetaArchive/public-documentation/wiki/Archives)
         * [BagSplit Utility](https://github.com/MetaArchive/public-documentation/wiki/Bag-Split-Utility)
         * [BagIt PHP](https://github.com/MetaArchive/public-documentation/wiki/BagIt-PHP)

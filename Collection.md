@@ -2,7 +2,7 @@
 
 The scope and boundaries of collections are determined by the member. Typically, collections correspond to either an archival collection, bibliographic collection, or artificial collections around a particular subject.
 
-LOCKSS 1.x does not include the concept of collections in its data model. In LOCKSS 1.x, all [archival units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) [(objects)](https://github.com/MetaArchive/public-documentation/wiki/Object) are organized by the [plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin) used to ingest them into the network. Plugins may or may not align with a collection.
+LOCKSS 1.x does not include the concept of collections in its data model. In LOCKSS 1.x, all [archival units](https://github.com/MetaArchive/public-documentation/wiki/AUs-%E2%80%90-Archival-Units) [(objects)](https://github.com/MetaArchive/public-documentation/wiki/Object) are organized by the [plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin) used to ingest them into the network. Plugins may or may not align with a collection.
 
 LOCKSS 1.x data model:
 

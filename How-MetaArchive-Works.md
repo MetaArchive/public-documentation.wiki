@@ -36,7 +36,7 @@ For some collections, [Content Preparation](https://github.com/MetaArchive/publi
 
 Member institutions prepare content for preservation, producing packages of content according to their local needs and workflows.
 
-![Preparing different digital contents and adding them to an Archival Unit (AU)](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/Prepare.png)
+<img src="https://github.com/MetaArchive/public-documentation/blob/main/assets/Prepare.png" alt="Preparing different digital contents and adding them to an Archival Unit (AU)" width="500">
 
 ### Phase 2: Configuring the MetaArchive Network to Ingest Content
 
@@ -59,15 +59,15 @@ Ingest of the new content becomes possible once MetaArchive servers have noticed
 
 The member creates an entry in the MetaArchive [Conspectus](https://github.com/MetaArchive/public-documentation/wiki/Conspectus), describing the collection(s) it is submitting for ingest.
 
-![View of the Conspectus ingest page](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/Ingest.png)
+<img src="https://github.com/MetaArchive/public-documentation/blob/main/assets/Ingest.png" alt="View of the Conspectus ingest page" width="500">
 
 Member makes content available to the network via a web “staging” server.
 
-![Diagram of the AU on the Staging Server, and the plugin being used to send the AU to the member storage node](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/Ingest_02.png)
+<img src="https://github.com/MetaArchive/public-documentation/blob/main/assets/Ingest_02.png" alt="Diagram of the AU on the Staging Server, and the plugin being used to send the AU to the member storage node" width="500">
 
 Five member storage nodes are assigned to ingest the new content.
 
-![Diagram of the Staging Server sending the AU to five other LOCKSS box servers in the MetaArchive network](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/Five_Replications.png)
+<img alt="Diagram of the Staging Server sending the AU to five other LOCKSS box servers in the MetaArchive network" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/Five_Replications.png" width="500">
 
 ### Phase 4: Preserving Content
 
@@ -86,15 +86,15 @@ Five member storage nodes are assigned to ingest the new content.
 
 Members can monitor progress and completion of the ingest process via the Conspectus.
 
-![Screenshot of a successful ingest page in Conspectus](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/How_MetaArchive_Works_05.png)
+<img alt="Screenshot of a successful ingest page in Conspectus" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/How_MetaArchive_Works_05.png" width="500">
 
 After ingest, storage nodes regularly and iteratively check in with each other (called "polling and voting") to make sure that all five copies of the content remain identical over time.
 
-![Diagram of the polling and voting mechanism between five servers](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/2022-10-10%2012_55_09-How_MetaArchive_Works_07.png)
+<img alt="Diagram of the polling and voting mechanism between five servers" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/2022-10-10%2012_55_09-How_MetaArchive_Works_07.png" width="500">
 
 If a mismatch is detected between two nodes, the servers determine regarding which copies are correct and which do not match, and then the network repairs the corrupted files and records that action.
 
-![Diagram of a corrupted file being identified and replaced with a healthy copy](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/How_MetaArchive_Works_08.png)
+<img alt="Diagram of a corrupted file being identified and replaced with a healthy copy" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/How_MetaArchive_Works_08.png" width="500">
 
 ### Phase 5: Restoration of Content
 

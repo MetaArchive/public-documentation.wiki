@@ -14,12 +14,6 @@ All of the various Conspectus elements can be accessed via the sidebar menu.
 
 You can read this page and then follow our [Ingest Content technical workflow](https://github.com/MetaArchive/public-documentation/wiki/Ingest-Content) to get started using the Conspectus for your collections.
 
-### Archives
-
-Collections are grouped together within Archives. Each Archive is identified by a title and each has a description. Archives are defined by the MetaArchive Content Committee and are used to designate collections of similar type (e.g., genre or subject) from across the entire MetaArchive membership. Archives do not functionally control or govern preservation operations in the network. You can think of Archives rather as a cataloging feature that helps to display collections with affinity in the Conspectus.
-
-A list of all Archives is available here: <https://conspectus.metaarchive.org/archives>.
-
 ### Collections
 
 Collections are associated with various Archives.

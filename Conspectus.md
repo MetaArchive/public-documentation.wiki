@@ -8,7 +8,7 @@ The MetaArchive Cooperative already has many Conspectus entries. Please review s
 
 ## Conspectus Overview
 
-This page provides an overview of how the Conspectus organizes its data. The Conspectus supports multiple [Archives](https://github.com/MetaArchive/public-documentation/wiki/Archives). Each Archive holds [Collections](https://github.com/MetaArchive/public-documentation/wiki/Collection), which contain [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)), that are created via a [Plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin). [Content Providers](https://github.com/MetaArchive/public-documentation/wiki/Content-Provider) (MetaArchive Members) use the Conspectus to create Collections and assign them to various Archives.
+This page provides an overview of how the Conspectus organizes its data. The Conspectus supports multiple [Archives](https://github.com/MetaArchive/public-documentation/wiki/Archives). Each Archive holds [Collections](https://github.com/MetaArchive/public-documentation/wiki/Collection), which contain [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/AUs-%E2%80%90-Archival-Units), that are created via a [Plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin). [Content Providers](https://github.com/MetaArchive/public-documentation/wiki/Content-Provider) (MetaArchive Members) use the Conspectus to create Collections and assign them to various Archives.
 
 All of the various Conspectus elements can be accessed via the sidebar menu.
 
@@ -22,7 +22,7 @@ A Member's Collections are listed on their Content Provider Details page. Clicki
 
 All of the above information is provided to the Conspectus by clicking on the "New Collection" link in the sidebar. The Member is presented with a form to supply the relevant entries for the information. Once created Members can edit certain Collection information by visiting the 'Edit Collection' button at the top of the Collection Details page.
 
-Once a [Plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin) is added to a Collection, [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) can be defined from the Collection Details page. This is available via the "Manage Archival Units" button at the bottom of the page.
+Once a [Plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin) is added to a Collection, [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/AUs-%E2%80%90-Archival-Units) can be defined from the Collection Details page. This is available via the "Manage Archival Units" button at the bottom of the page.
 
 The Plugin XML can also be viewed on the Collection Details page by visiting the appropriate tab.
 

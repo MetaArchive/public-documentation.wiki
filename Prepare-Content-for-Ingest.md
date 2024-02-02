@@ -12,7 +12,7 @@ It would be ideal to work on creating an effective and accurate inventory of all
 
 *Basic Example of an Excel Digital Collection Inventory*
 
-![Spreadsheet view of a Basic Example of an Excel Digital Collection Inventory](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/image2022-9-23_14-8-53.png)  
+<img alt="Spreadsheet view of a Basic Example of an Excel Digital Collection Inventory" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/image2022-9-23_14-8-53.png" width="500">  
 
 #### Categories of Content
 
@@ -133,7 +133,7 @@ Situations when file names need revision:
 * File naming structure is unclear and not useful in identifying collection content.
 * File names are highly inconsistent or inaccurate.
 
-![Spreadsheet showing records of file name changes](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/image2022-9-23_14-10-1.png)
+<img alt="Spreadsheet showing records of file name changes" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/image2022-9-23_14-10-1.png" width="500">
 
 *Example Spreadsheet recording file name changes*
 
@@ -207,7 +207,7 @@ vchs-dc2005-001-0008.jpg, 2005.001.0008       8/30/2005 1/11/2008 <http://vision
 
 ##### Example of Item Level Metadata exported from InDiPres member collection metadata in CONTENTdm
 
-![Spreadsheet view of item-level metadata](https://github.com/MetaArchive/public-documentation/blob/main/MetaArchive%20Cooperative/attachments/image2022-9-23_14-10-41.png)
+<img alt="Spreadsheet view of item-level metadata" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/image2022-9-23_14-10-41.png" width="500">
 
 *InDiPres member CONTENTdm metadata formatted in an Excel Spreadsheet*
 

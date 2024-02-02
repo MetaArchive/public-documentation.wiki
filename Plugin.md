@@ -1,6 +1,6 @@
 In [LOCKSS](https://github.com/MetaArchive/public-documentation/wiki/LOCKSS) jargon, a **Plugin** is an XML structured file that conforms to the organization of content into [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) on a web server.  It instructs the [LOCKSS](https://github.com/MetaArchive/public-documentation/wiki/LOCKSS) software how to crawl, in terms of defining a starting [URL](http://en.wikipedia.org/wiki/URL), where to look for [manifest pages](https://github.com/MetaArchive/public-documentation/wiki/Manifest), and how to decide which URLs to ingest/copy from the content-providing website.
 
-**Plugin Identifier** JAVA style identifier, eg org.lockss.ingest, that identifies a plugin uniquely in a LOCKSS network. [Term from MetaArchive Wiki]
+**Plugin Identifier** JAVA style identifier (e.g. org.lockss.ingest) that identifies a plugin uniquely in a LOCKSS network. [Term from MetaArchive Wiki]
 
 **Plugin Name** short descriptive name for your plugin. [Term from MetaArchive Wiki]
 

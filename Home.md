@@ -34,6 +34,7 @@ Welcome to the MetaArchive Public Documentation wiki!
         * [Collection](https://github.com/MetaArchive/public-documentation/wiki/Collection)
         * [Community Facilitator](https://github.com/MetaArchive/public-documentation/wiki/Community-Facilitator)
         * [Conspectus](https://github.com/MetaArchive/public-documentation/wiki/Conspectus)
+        * [Content Provider](https://github.com/MetaArchive/public-documentation/wiki/Content-Provider)
         * [DART](https://github.com/MetaArchive/public-documentation/wiki/DART)
         * [Exactly](https://github.com/MetaArchive/public-documentation/wiki/Exactly)
         * [File archivers and zipping](https://github.com/MetaArchive/public-documentation/wiki/File-archivers-and-zipping)

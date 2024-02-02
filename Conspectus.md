@@ -12,7 +12,7 @@ This page provides an overview of how the Conspectus organizes its data. The Con
 
 All of the various Conspectus elements can be accessed via the sidebar menu.
 
-You can read this page and then follow our [Ingest Content](https://github.com/MetaArchive/public-documentation/wiki/Ingest-Content) to get started using the Conspectus for your collections.
+You can read this page and then follow our [Ingest Content technical workflow](https://github.com/MetaArchive/public-documentation/wiki/Ingest-Content) to get started using the Conspectus for your collections.
 
 ### Content Providers
 

@@ -26,7 +26,7 @@ Once a [Plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin)
 
 The Plugin XML can also be viewed on the Collection Details page by visiting the appropriate tab.
 
-Metadata that has been supplied via the "Metadata Editor" is also able to be viewed on the Collection Details page.
+[Metadata](https://github.com/MetaArchive/public-documentation/wiki/Metadata) that has been supplied via the "Metadata Editor" is also able to be viewed on the Collection Details page.
 
 A Member can view all of their Collections by clicking on "My Collections" in the left sidebar.
 

@@ -22,7 +22,7 @@ A Member's Collections are listed on their Content Provider Details page. Clicki
 
 All of the above information is provided to the Conspectus by clicking on the "New Collection" link in the sidebar. The Member is presented with a form to supply the relevant entries for the information. Once created Members can edit certain Collection information by visiting the 'Edit Collection' button at the top of the Collection Details page.
 
-Once a Plugin is added to a Collection, [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) can be defined from the Collection Details page. This is available via the "Manage Archival Units" button at the bottom of the page (more on Archival Units below).
+Once a [Plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin) is added to a Collection, [Archival Units](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) can be defined from the Collection Details page. This is available via the "Manage Archival Units" button at the bottom of the page.
 
 The Plugin XML can also be viewed on the Collection Details page by visiting the appropriate tab.
 

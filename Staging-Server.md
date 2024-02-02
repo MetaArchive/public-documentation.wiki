@@ -1,6 +1,6 @@
 ## Definitions
 
-A **staging server** is a location where [archival units (AUs)](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) are placed to await ingest into the MetaArchive [LOCKSS](https://github.com/MetaArchive/public-documentation/wiki/LOCKSS) network.  A [plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin) is used to "show" the LOCKSS network where the incoming AUs are located.
+A **staging server** is a location where [AUs](https://github.com/MetaArchive/public-documentation/wiki/Archival-Units-(AUs)) are placed to await ingest into the MetaArchive [LOCKSS](https://github.com/MetaArchive/public-documentation/wiki/LOCKSS) network.  A [plugin](https://github.com/MetaArchive/public-documentation/wiki/Plugin) is used to "show" the LOCKSS network where the incoming AUs are located.
 
 **Staging Server/Web Server/Harvest Server** - A server that is open to the public or controlled access for the MetaArchive network to be used for crawling the content.  MetaArchive members add content to a staging server where it is harvested first for testing, and once a test crawl is successful, the content is harvested from the staging server into 5 of the MetaArchive network’s LOCKSS servers.
 

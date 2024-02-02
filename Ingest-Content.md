@@ -34,18 +34,18 @@ Operating systems like Windows and and MacOS often include invisible system file
 
 Additionally, web-based files with non-alphanumeric characters need to limit those characters to just dots, hyphens, and underscores: . - \_
 
-Follow the steps at [Using the BagIt find-bad-files.py Script](/public-documentation/MetaArchive Cooperative/Technical Workflows/Ingest Content/Using the BagIt find-bad-files.py Script) to ensure that any junk files are removed and that filenames are correctly formatted.
+Follow the steps at [Using the BagIt find-bad-files.py Script](https://github.com/MetaArchive/public-documentation/wiki/Using-the-BagIt-find%E2%80%90bad%E2%80%90files.py-Script) to ensure that any junk files are removed and that filenames are correctly formatted.
 
 This step is optional since the extra files won't cause problems for LOCKSS or the AUs, so some institutions may choose to skip this step to save time/effort.
 
 Serialization (zip / tar) (optional)
 ------------------------------------
 
-Zipping or tarring a group of files using a [file archiver](/public-documentation/MetaArchive Cooperative/Knowledge Base/File archivers and zipping) makes recovery/movement a little easier technically, if there aren't thousands of files. But it's not the best thing for every scenario:
+Zipping or tarring a group of files using a [file archiver](https://github.com/MetaArchive/public-documentation/wiki/File-archivers-and-zipping) makes recovery/movement a little easier technically, if there aren't thousands of files. But it's not the best thing for every scenario:
 
-* If you're using temporary [staging](/public-documentation/MetaArchive Cooperative/Knowledge Base/Staging Server), it might make sense to zip/tar your archival units.
+* If you're using temporary [staging](https://github.com/MetaArchive/public-documentation/wiki/Staging-Server), it might make sense to zip/tar your archival units.
 * However, if you're using permanent staging (e.g. a publicly crawlable site of journals), it doesn't make as much sense to zip/tar.
-* If you are using AWS for staging, AUs need to be [serialized](/public-documentation/MetaArchive Cooperative/Knowledge Base/Serialization). (Source: AirTable Question "[Should bags be zipped?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/recty6nC3zoifktUF)")
+* If you are using AWS for staging, AUs need to be [serialized](https://github.com/MetaArchive/public-documentation/wiki/Serialization). (Source: AirTable Question "[Should bags be zipped?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/recty6nC3zoifktUF)")
 
 This step is optional since LOCKSS can handle both regular (non-serialized) and zipped/tarred (serialized) files, so institutions may choose to skip this step depending on their workflows/needs.
 
@@ -62,24 +62,24 @@ This step is optional since LOCKSS can handle both compressed and uncompressed z
 Bagging (optional)
 ------------------
 
-**[Bagging](/public-documentation/MetaArchive Cooperative/Knowledge Base/Bags and Bagging)** refers to using the [BagIt Specification](https://www.ietf.org/rfc/rfc8493.txt) from the Library of Congress to package up content into a standardized format that includes generating checksums for files and recording contact information for the included content (see: [BagIt at Wikipedia](https://en.wikipedia.org/wiki/BagIt)).  These standardized files, called **bags**, can be used to create AUs.
+**[Bagging](https://github.com/MetaArchive/public-documentation/wiki/Bags-and-Bagging)** refers to using the [BagIt Specification](https://www.ietf.org/rfc/rfc8493.txt) from the Library of Congress to package up content into a standardized format that includes generating checksums for files and recording contact information for the included content (see: [BagIt at Wikipedia](https://en.wikipedia.org/wiki/BagIt)).  These standardized files, called **bags**, can be used to create AUs.
 
 There are many tools available to create bags, including several that MetaArchive members have used:
 
-* [Bagger](/public-documentation/MetaArchive Cooperative/Knowledge Base/Bagger)
-* [BagIt Python](/public-documentation/MetaArchive Cooperative/Knowledge Base/BagIt Python)
-* [DART](/public-documentation/MetaArchive Cooperative/Knowledge Base/DART)
-* [Exactly](/public-documentation/MetaArchive Cooperative/Knowledge Base/Exactly)
+* [Bagger](https://github.com/MetaArchive/public-documentation/wiki/Bagger)
+* [BagIt Python](https://github.com/MetaArchive/public-documentation/wiki/BagIt-Python)
+* [DART](https://github.com/MetaArchive/public-documentation/wiki/DART)
+* [Exactly](https://github.com/MetaArchive/public-documentation/wiki/Exactly)
 * [Java BagIt Library (BIL)](https://github.com/LibraryOfCongress/bagit-java)
 
 The MetaArchive has prepared a series of easy-to-follow instructions for making use of Bagger and bagit.py. Those instructions can be found beginning on page 7 of the ![MetaArchiveBagItUsageInstructions.pdf](attachments/MetaArchiveBagItUsageInstructions.pdf).
 
-Bagging creates [checksums](/public-documentation/MetaArchive Cooperative/Knowledge Base/Checksum) and [manifests](/public-documentation/MetaArchive Cooperative/Knowledge Base/Manifest), but these are **not** required for the LOCKSS software to work – LOCKSS manages fixity using the [polling and voting](/public-documentation/MetaArchive Cooperative/Knowledge Base/Polling and Voting) functionality of the software. This provides some context for the AirTable Question "[Are any member orgs ingesting non-bagged content?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/recY3kck5pDsQlsUq)"
+Bagging creates [checksums](https://github.com/MetaArchive/public-documentation/wiki/Checksum) and [manifests](https://github.com/MetaArchive/public-documentation/wiki/Manifest), but these are **not** required for the LOCKSS software to work – LOCKSS manages fixity using the [polling and voting](/public-documentation/MetaArchive Cooperative/Knowledge Base/Polling and Voting) functionality of the software. This provides some context for the AirTable Question "[Are any member orgs ingesting non-bagged content?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/recY3kck5pDsQlsUq)"
 
 HTML Manifest Page (required)
 -----------------------------
 
-Before ingesting the AU, you need to create an [HTML Manifest Page](/public-documentation/MetaArchive Cooperative/Knowledge Base/HTML Manifest Page) that describes the content, contact information, and permissions for LOCKSS to crawl/harvest the data.
+Before ingesting the AU, you need to create an [HTML Manifest Page](https://github.com/MetaArchive/public-documentation/wiki/HTML-Manifest-Page) that describes the content, contact information, and permissions for LOCKSS to crawl/harvest the data.
 
 Stage AUs
 =========

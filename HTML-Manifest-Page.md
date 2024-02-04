@@ -6,7 +6,7 @@ LOCKSS requires the inclusion of an **HTML Manifest Page** for each AU in the LO
 
 This manifest page should be placed in the top-level directory (i.e., the base\_url):
 
-![2023-07-20 10_41_42-HBCU_LA_Collections.png](attachments/2023-07-20 10_41_42-HBCU_LA_Collections.png)
+<img alt="" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/2023-07-20%2010_41_42-HBCU_LA_Collections.png">
 
 It does not need to contain links to archival units like most standard manifest pages.  The template can be found here: <https://github.com/MetaArchive/educopia/blob/master/manifestpages/mabagitmanifest.html>
 

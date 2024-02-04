@@ -4,7 +4,7 @@ Prior to creating a Bag of collection data it is important to isolate any hidden
 
 Of special significance, because LOCKSS makes use of http to retrieve Bagged collection files at a URL, any empty spaces in file names will be URL encoded and result in a file stored with inserted characters that were not present in the file name at the source URL. Upon an export of Bagged collections these encodings will be present and differ from what was recorded in the original BagIt manifest. In addition to isolating problematic system files the find-bad-files.py script alerts to file names that contain empty spaces so that these can be remedied with underscores in accordance with best practices for file naming conventions.
 
-Making use of the find-bad-files.py script occurs during Phase 2, Step 2 in [Getting Started with BagIt for MetaArchive](https://wiki.metaarchive.org/metawiki/index.php/Getting_Started_with_BagIt_for_MetaArchive "Getting Started with BagIt for MetaArchive").
+Making use of the find-bad-files.py script occurs when you're [creating Archival Units prior to ingest](https://github.com/MetaArchive/public-documentation/wiki/Ingest-Content#create-archival-units-aus).
 
 The find-bad-files.py script can be obtained from our MetaArchive GitHub repository here: <https://github.com/MetaArchive/metaarchive-qa-tools>. Usage is documented in the README, which is also provided below.
 

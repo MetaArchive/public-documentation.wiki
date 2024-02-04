@@ -19,7 +19,7 @@ Once your content is prepped, follow the optional and required steps described b
 2. Optionally, use a file archiver to [zip/tar](https://github.com/MetaArchive/public-documentation/wiki/Serialization) the file.
 3. Optionally, use lossless compression to reduce the storage footprint of the AU.
 4. Optionally, bag content – MetaArchive supports [BagIt](https://github.com/MetaArchive/public-documentation/wiki/Bags-and-Bagging)-based ingests.
-5. Make sure to create an HTML Manifest Page, which LOCKSS uses to record permission for crawling/harvesting.
+5. Make sure to create an [HTML Manifest Page](https://github.com/MetaArchive/public-documentation/wiki/HTML-Manifest-Page), which LOCKSS uses to record permission for crawling/harvesting.
 
 For ingests over 1TB (terabyte), please contact the Community Facilitator a few months in advance to give time to plan for network load balancing.
 

@@ -27,10 +27,4 @@ If -v or --verbose is provided, the reasons for the results being matched will b
 
 * Characters must be URL-safe. For our purposes, we strictly limit the characters present in filenames to letters, numbers, dots (.), hyphens (-), and underscores (\_).
 * Filenames must start with a letter or number. This prevents inclusion of various hidden files, config files, .DS\_store, tilde-prefixed backups, and other likely-undesired files.
-* Filenames must not equal "Thumbs.db".
-
-  
-[<< Back to Getting Started with BagIt for MetaArchive](https://wiki.metaarchive.org/metawiki/index.php/Getting_Started_with_BagIt_for_MetaArchive#Phase_2:_Obtaining_.26_Using_BagIt_Tools_for_MetaArchive "Getting Started with BagIt for MetaArchive")  
-Retrieved from "<https://wiki.metaarchive.org/metawiki/index.php?title=Using_the_BagIt_find-bad-files.py_Script&oldid=7831>"
-
-
+* Filenames must not equal "Thumbs.db"

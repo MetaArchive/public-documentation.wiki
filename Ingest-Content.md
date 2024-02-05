@@ -72,9 +72,9 @@ There are many tools available to create bags, including several that MetaArchiv
 * [Exactly](https://github.com/MetaArchive/public-documentation/wiki/Exactly)
 * [Java BagIt Library (BIL)](https://github.com/LibraryOfCongress/bagit-java)
 
-The MetaArchive has prepared a series of easy-to-follow instructions for making use of Bagger and bagit.py. Those instructions can be found beginning on page 7 of the ![MetaArchiveBagItUsageInstructions.pdf](attachments/MetaArchiveBagItUsageInstructions.pdf).
+The MetaArchive has prepared a series of easy-to-follow instructions for making use of Bagger and bagit.py. Those instructions can be found beginning on page 7 of the ![MetaArchiveBagItUsageInstructions.pdf](https://github.com/MetaArchive/public-documentation/blob/main/assets/MetaArchiveBagItUsageInstructions.pdf).
 
-Bagging creates [checksums](https://github.com/MetaArchive/public-documentation/wiki/Checksum) and [manifests](https://github.com/MetaArchive/public-documentation/wiki/Manifest), but these are **not** required for the LOCKSS software to work – LOCKSS manages fixity using the [polling and voting](/public-documentation/MetaArchive Cooperative/Knowledge Base/Polling and Voting) functionality of the software. This provides some context for the AirTable Question "[Are any member orgs ingesting non-bagged content?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/recY3kck5pDsQlsUq)"
+Bagging creates [checksums](https://github.com/MetaArchive/public-documentation/wiki/Checksum) and [manifests](https://github.com/MetaArchive/public-documentation/wiki/Manifest), but these are **not** required for the LOCKSS software to work – LOCKSS manages fixity using the [polling and voting](https://github.com/MetaArchive/public-documentation/wiki/Polling-and-Voting) functionality of the software. This provides some context for the AirTable Question "[Are any member orgs ingesting non-bagged content?](https://airtable.com/shrC6B0dj791XsSAa/tblEkzKRxJh7Cea7g/viwciniHrChrmIqDs/recY3kck5pDsQlsUq)"
 
 HTML Manifest Page (required)
 -----------------------------

@@ -2,9 +2,9 @@ In [LOCKSS](https://github.com/MetaArchive/public-documentation/wiki/LOCKSS) jar
 
 **Plugin Identifier** JAVA style identifier (e.g. org.lockss.ingest) that identifies a plugin uniquely in a LOCKSS network. [Term from MetaArchive Wiki]
 
-**Plugin Name** short descriptive name for your plugin. [Term from MetaArchive Wiki]
+**Plugin Name** short descriptive name for your plugin.
 
-**Plugin Repository** LOCKSS daemons are configured to read plugin definitions from web accessible plugin repositories. Plugins are deployed to plugin repositories as signed and jared files. [Term from MetaArchive Wiki]
+**Plugin Repository** LOCKSS daemons are configured to read plugin definitions from web accessible plugin repositories. Plugins are deployed to plugin repositories as signed and jarred files.
 
 Learn how to create plugins at: [Building a Plugin](https://github.com/MetaArchive/public-documentation/wiki/Building-a-Plugin)
 

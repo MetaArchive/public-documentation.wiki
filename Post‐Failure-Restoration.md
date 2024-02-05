@@ -18,7 +18,7 @@ Click the image below to see an explanation of what's in a LOCKSS backup.  Note
 
 ### Option 1 (MA Managed): Backup Cache Config to the /var/log/lockss/backup-file directory, and copy to the Admin server
 
-By default, all MetaArchive caches are now set up to create a Backup to the local LOCKSS box using the [LOCKSS Administration GUI](/public-documentation/MetaArchive Cooperative/Knowledge Base/LOCKSS) under **Expert Config:**
+By default, all MetaArchive caches are now set up to create a Backup to the local LOCKSS box using the [LOCKSS Administration GUI](https://github.com/MetaArchive/public-documentation/wiki/LOCKSS) under **Expert Config:**
 
 > 
 > ```

@@ -3,7 +3,7 @@
 * Core support for the LOCKSS software is provided by Stanford University Libraries (see <https://www.lockss.org/>).
 * See the LOCKSS documentation portal at <https://lockss.github.io/>.
 * See the LOCKSS Community Wiki at <https://github.com/lockss/community/wiki>
-* See the Cross-[PLN](/public-documentation/MetaArchive Cooperative/Knowledge Base/PLN - Private LOCKSS Network) Technical Working Group shared code repository at: <https://github.com/Cross-PLN-Technical-Working-Group>
+* See the Cross-[PLN](https://github.com/MetaArchive/public-documentation/wiki/PLN-%E2%80%90-Private-LOCKSS-Network) Technical Working Group shared code repository at: <https://github.com/Cross-PLN-Technical-Working-Group>
 
 A **LOCKSS network** is a network of LOCKSS caches that are maintained with a common title database  
 
@@ -13,7 +13,7 @@ The LOCKSS Daemon is the core LOCKSS software program.  A *daemon* is a compute
 
 Administrators can use the **LOCKSS Administration** [GUI](https://en.wikipedia.org/wiki/Graphical_user_interface) to interact with their local LOCKSS box.
 
-![metaarchive.auctr.edu_ LOCKSS Administration.png](attachments/metaarchive.auctr.edu_ LOCKSS Administration.png)
+<img alt="Screenshot of the LOCKSS Daemon main page" src="https://github.com/MetaArchive/public-documentation/blob/main/assets/metaarchive.auctr.edu_%20LOCKSS%20Administration.png">
 
 Available from the center or right-side menu:
 

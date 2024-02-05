@@ -28,3 +28,7 @@ If -v or --verbose is provided, the reasons for the results being matched will b
 * Characters must be URL-safe. For our purposes, we strictly limit the characters present in filenames to letters, numbers, dots (.), hyphens (-), and underscores (\_).
 * Filenames must start with a letter or number. This prevents inclusion of various hidden files, config files, .DS\_store, tilde-prefixed backups, and other likely-undesired files.
 * Filenames must not equal "Thumbs.db"
+
+#### See Also
+
+* [MetaArchive QA Tools](https://github.com/MetaArchive/public-documentation/wiki/MetaArchive-QA-Tools)

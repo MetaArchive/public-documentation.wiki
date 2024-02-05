@@ -8,7 +8,7 @@ A **manifest file** in computing is a file containing metadata for a group of ac
 
 In MetaArchive & LOCKSS, manifest files are used to help describe the files gathered together in an [Archival Unit](https://github.com/MetaArchive/public-documentation/wiki/AUs-%E2%80%90-Archival-Units).
 
-Manifest files are easily created using [bagging](/public-documentation/MetaArchive Cooperative/Knowledge Base/Bags and Bagging) software.
+Manifest files are easily created using [bagging](https://github.com/MetaArchive/public-documentation/wiki/Bags-and-Bagging) software.
 
 However, manifest files are ***not* required** for the LOCKSS software to work, but they help make it clear what is in an AU.
 

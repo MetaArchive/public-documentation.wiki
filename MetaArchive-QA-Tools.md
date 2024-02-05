@@ -62,3 +62,7 @@ When invoked, the `lockss-manifest-validate.py` script will output a log (simila
 python lockss-manifest-validate.py [-h|--help] <HashCUS> <manifest-md5>
 
 ```
+
+#### See Also
+
+* [Using the BagIt find_bad_files.py script](https://github.com/MetaArchive/public-documentation/wiki/Using-the-BagIt-find%E2%80%90bad%E2%80%90files.py-Script)

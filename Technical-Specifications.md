@@ -244,8 +244,7 @@ Members that will be packaging and ingesting their content as [BagIt bags](https
 </table>
 
 
-2. Operational Requirements
----------------------------
+## 2. Operational Requirements
 
 ### 2.1 Preparing the Technical Environment
 
@@ -259,8 +258,7 @@ Members opting to host caches must purchase hardware, or utilize local IT servic
 
 Member institutions must be prepared to adequately staff the necessary roles (see Skills Recommendations above) to implement and maintain a MetaArchive LOCKSS cache throughout the period of their membership.
 
-3. Support and Equipment Life Cycles
-------------------------------------
+## 3. Support and Equipment Life Cycles
 
 ### 3.1 Member Obligations
 
@@ -274,8 +272,7 @@ MetaArchive members hosting caches agree to either repurpose their technical har
 
 In the case of catastrophic circumstances, Members have the ability to request technical and financial assistance with the restoration of a preservation site’s caches, software, and collections by the MetaArchive Cooperative. These requests will be reviewed and, at the discretion of the Leadership Team, in coordination with the Membership, either approved or denied.
 
-4. Technical Infrastructure
----------------------------
+## 4. Technical Infrastructure
 
 ### 4.1 Servers
 
